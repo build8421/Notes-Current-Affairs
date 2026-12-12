@@ -28,4 +28,4 @@ Place notes into the matching subject file instead of dumping everything into `C
 ## 4. Note Style (Obsidian Markdown)
 * Keep bullets concise, factual, and exam-oriented (bold key constitutional articles, bodies, dates, limits, and Prelims traps).
 * Include `*(Source: <Lecture Date> Lecture & PDF)*`, `**Audio Insight (Prelims Trap):**` for extra verbal nuances from recordings, and Obsidian `[[wikilinks]]` for cross-references.
-* After adding notes from a new lecture, update the **Lecture & Study Log** in `CA.md`.
+* After adding notes from a new lecture, update the **Lecture & Study Log** in `CA.md` (with lecture date and topic links only—no raw audio/PDF filenames).
