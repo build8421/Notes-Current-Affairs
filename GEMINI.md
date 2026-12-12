@@ -5,7 +5,7 @@ This workspace (`/Users/z/work/notes/CA1`) is an **Obsidian vault** for **UPSC C
 ## 0. One-Word Trigger: `run`
 If the user simply types **`run`** (or `Run`), execute the full workflow automatically without asking clarifying questions:
 1. **Pick latest audio + matching PDF:** Look in `_inbox/` inside the vault. Select the **highest-numbered timestamped `.aac` file** (e.g., `YYYYMMDDHHMMSS.aac`: between `20261212145824.aac` and `20261213000834.aac`, pick `20261213000834.aac`) and find the matching class notes PDF (e.g., `Current Affairs (30th November)  Class Notes.pdf`).
-2. **Read 100% of audio & matching slides:** Process the entire recording without truncating the end (DO NOT RUN heavy local AI/transcription on this low power device), and match the spoken topic(s) to the corresponding PDF slides—including visual/handwritten annotations.
+2. **Read 100% of audio & matching slides:** Process the entire recording without truncating the end (**DO NOT RUN** heavy local AI/transcription on this low power device), and match the spoken topic(s) to the corresponding PDF slides—including visual/handwritten annotations (see **Section 5** for the current processing method).
 3. **Check existing notes first:** Read `CA.md` and the relevant `01`–`08` file(s) so updates merge into existing topics instead of duplicating them.
 4. **Synthesize & file:** Combine **all PDF slide facts + all audio explanations/examples/Prelims traps** into the matching GS file(s) using the style rules below, add any places to `08-Mapping-Places-in-News.md`, and update `CA.md` **Lecture & Study Log** (date + topic links only—no raw filenames).
 5. **Report briefly:** List the added/updated topics and clickable file links.
@@ -39,3 +39,8 @@ Place notes into the matching subject file instead of dumping everything into `C
 * **Zero fact loss (compact, not incomplete):** Keep bullets short using `—`, `/`, or `|` instead of filler words, **without ever dropping historical or geographical details** (exact dynasties, regions, rivers, ghats, borders, legends, articles, dates, limits, and Prelims traps).
 * **Tags & Links:** Use `*(<Lecture Date>)*`, `**Prelims Trap (Audio):**` for verbal insights from recordings, and Obsidian `[[wikilinks]]` for cross-references.
 * **Log:** After adding notes from a lecture, update **Lecture & Study Log** in `CA.md` (lecture date and topic links only—no raw audio/PDF filenames).
+
+## 5. Processing Method (Current Tools)
+*(Implementation detail—swap out if better tools or model capabilities become available.)*
+* **Audio:** If >2 min (~2.5 MB), losslessly split into **~2-minute (120s) chunks** in scratch (`ffmpeg -i <src> -f segment -segment_time 120 -c copy chunk_%02d.aac`), then read every chunk via `read_file`. **DO NOT RUN** heavy local AI/transcription on this low power device.
+* **PDF:** Extract a quick slide-title text index (`pdftotext`) and slice only the matching slide range (`qpdf`) into a scratch PDF before calling `read_file` (with screenshots) on those slides.
