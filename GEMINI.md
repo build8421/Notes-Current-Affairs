@@ -4,17 +4,17 @@ This workspace (`/Users/z/work/notes/CA1`) is an **Obsidian vault** for **UPSC C
 
 ## 0. One-Word Trigger: `run`
 If the user simply types **`run`** (or `Run`), execute the full workflow automatically without asking clarifying questions:
-1. **Pick latest audio + matching PDF in `/Users/z/Downloads`:** Select the **highest-numbered timestamped `.aac` file** (e.g., `YYYYMMDDHHMMSS.aac`: between `20261212145824.aac` and `20261213000834.aac`, pick `20261213000834.aac`) and find the matching class notes PDF (e.g., `Current Affairs (30th November)  Class Notes.pdf`).
-2. **Read 100% of audio & matching slides:** If the `.aac` is large (>~3 MB / >3 min), split it by ADTS frames into ~2.5-minute chunks in your scratch folder first so `read_file` never truncates the end; then match the spoken topic(s) to the corresponding PDF slide(s).
+1. **Pick latest audio + matching PDF:** Look in `_inbox/` inside the vault. Select the **highest-numbered timestamped `.aac` file** (e.g., `YYYYMMDDHHMMSS.aac`: between `20261212145824.aac` and `20261213000834.aac`, pick `20261213000834.aac`) and find the matching class notes PDF (e.g., `Current Affairs (30th November)  Class Notes.pdf`).
+2. **Read 100% of audio & matching slides:** Process the entire recording without truncating the end (DO NOT RUN heavy local AI/transcription on this low power device), and match the spoken topic(s) to the corresponding PDF slides—including visual/handwritten annotations.
 3. **Check existing notes first:** Read `CA.md` and the relevant `01`–`08` file(s) so updates merge into existing topics instead of duplicating them.
 4. **Synthesize & file:** Combine **all PDF slide facts + all audio explanations/examples/Prelims traps** into the matching GS file(s) using the style rules below, add any places to `08-Mapping-Places-in-News.md`, and update `CA.md` **Lecture & Study Log** (date + topic links only—no raw filenames).
 5. **Report briefly:** List the added/updated topics and clickable file links.
 
 ## 1. Input Sources
-* **Where to look:** Voice recordings (`YYYYMMDDHHMMSS.aac`, `.m4a`, `.mp3`) and class notes PDFs in `/Users/z/Downloads` (or files explicitly provided by the user). Always pick the **latest numbered `.aac` file** unless told otherwise.
-  * *Example filenames in `~/Downloads`:* older `20261212145824.aac`, newer `20261213000834.aac` (→ pick `20261213000834.aac`), paired with `Current Affairs (30th November)  Class Notes.pdf`.
+* **Where to look:** Voice recordings (`YYYYMMDDHHMMSS.aac`, `.m4a`, `.mp3`) and class notes PDFs in `_inbox/` inside the vault. Always pick the **latest numbered `.aac` file** unless told otherwise.
+  * *Example filenames in `_inbox/`:* older `20261212145824.aac`, newer `20261213000834.aac` (→ pick `20261213000834.aac`), paired with `Current Affairs (30th November)  Class Notes.pdf`.
 * **One-stop synthesis:** Match the topic from the voice recording to its corresponding PDF slide(s) and combine **all slide facts + all audio explanations/examples/Prelims traps** into a single complete revision note.
-* **Completeness:** Process the entire voice recording (split large audio files in scratch if needed so nothing at the end is truncated) and all relevant slides in the PDF.
+* **Completeness:** Process the entire voice recording (chunking large audio files in scratch if needed so nothing at the end is truncated) and all relevant slides in the PDF.
 
 ## 2. File Routing (By UPSC GS Paper)
 Place notes into the matching subject file instead of dumping everything into `CA.md`:
