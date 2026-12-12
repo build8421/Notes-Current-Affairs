@@ -1,0 +1,31 @@
+---
+title: UPSC Current Affairs — Master Index
+target_exam: UPSC CSE (Prelims & Mains)
+tags:
+  - upsc
+  - current-affairs
+  - index
+---
+
+# UPSC Current Affairs — Master Index
+
+This vault organizes Current Affairs **topic-wise by UPSC GS Paper** so related updates from future lectures, PDFs, and voice recordings are **clubbed together** under the same thematic headings instead of scattered across dated files.
+
+---
+
+## Subject Files (By UPSC Syllabus)
+
+| GS Paper | File | Scope & Thematic Buckets |
+| :--- | :--- | :--- |
+| **GS I** | [[01-Art-and-Culture]] | Festivals, Fairs, Architecture, Heritage, Literature, Traditions |
+| **GS II** | [[02-Polity-and-Governance]] | Judiciary, Fundamental Rights, Constitutional & Statutory Bodies, Parliament |
+| **GS II** | [[03-Social-Justice-and-Schemes]] | Welfare Schemes, Women & Child, Skill Development, Portals, Education |
+| **GS II** | [[04-International-Relations]] | Bilateral Ties, Groupings (IORA, BRICS, WEF), FTAs, Global Geopolitics |
+| **GS III** | [[05-Economy-and-Infrastructure]] | Banking & Corporate Governance, Aviation/Infra, Telecom/TRAI, Trade |
+| **GS II / III** | [[06-Science-Health-and-Environment]] | Public Health & Food Safety (FSSAI), Env Conventions, S&T, Emerging Tech |
+| **GS III** | [[07-Internal-Security]] | Intelligence & Surveillance (NATGRID), Counter-Terrorism, Defence |
+| **Prelims** | [[08-Mapping-Places-in-News]] | India & World Places in News (borders, rivers, ports, heritage sites) |
+
+---
+
+## Lecture & Study Log
