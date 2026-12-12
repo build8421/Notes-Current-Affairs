@@ -17,10 +17,12 @@ tags:
 ## India
 * **Cuttack / Mahanadi River (Odisha):** **Gadagadia Ghata** hosts **Bali Jatra** & **Boita Bandana** (Kartik Purnima). [[01-Art-and-Culture#Boita Bandana Festival, Bali Jatra & Khudurukuni Osha]]
 * **Sonipat (Haryana):** **O.P. Jindal Global University (JGU)** hosts **"Guardians of the Republic"** (India's first Chief Justices of India Museum). [[02-Polity-and-Governance#India's First Chief Justices of India Museum & Office of CJI]]
+* **Chaubatia (Uttarakhand):** Hosted the **2026 edition** of the India–UAE **Mountain Guardian** Army exercise. [[04-International-Relations#India–UAE Joint Defence Cooperation Committee (14th JDCC) & Bilateral Ties]]
 
 ---
 
 ## West Asia & Mediterranean
+* **Abu Dhabi (UAE) / Strait of Hormuz / Gulf of Oman:** **Abu Dhabi** hosted the **14th India–UAE JDCC** (Nov 2026); proximity to the **Strait of Hormuz** and **Gulf of Oman** underpins India's energy security, maritime awareness, and **IMEC** connectivity. [[04-International-Relations#India–UAE Joint Defence Cooperation Committee (14th JDCC) & Bilateral Ties]]
 
 ---
 
