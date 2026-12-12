@@ -32,3 +32,4 @@ This vault organizes Current Affairs **topic-wise by UPSC GS Paper** so related 
 
 * **30 Nov 2026 Lecture**
   * Read & filed: **Boita Bandana Festival, Bali Jatra & Khudurukuni Osha** → [[01-Art-and-Culture#Boita Bandana Festival, Bali Jatra & Khudurukuni Osha]]
+  * Read & filed: **India's First Chief Justices of India Museum & Office of CJI** → [[02-Polity-and-Governance#India's First Chief Justices of India Museum & Office of CJI]]

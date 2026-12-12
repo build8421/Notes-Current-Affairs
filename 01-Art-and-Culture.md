@@ -29,6 +29,7 @@ tags:
 ---
 
 ## Architecture, Museums & Heritage
+* **CJI Museum ("Guardians of the Republic") — Sonipat, Haryana:** India's first museum for Chief Justices of India at **O.P. Jindal Global University (JGU)** (5 galleries, 22 Eighth Schedule handloom tapestries, SC & 25 HC models). → [[02-Polity-and-Governance#India's First Chief Justices of India Museum & Office of CJI]] *(30 Nov 2026)*
 
 ---
 
