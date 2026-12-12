@@ -15,6 +15,7 @@ tags:
 ---
 
 ## India
+* **Cuttack / Mahanadi River (Odisha):** **Gadagadia Ghata** hosts **Bali Jatra** & **Boita Bandana** (Kartik Purnima). [[01-Art-and-Culture#Boita Bandana Festival, Bali Jatra & Khudurukuni Osha]]
 
 ---
 
