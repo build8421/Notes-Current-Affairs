@@ -38,3 +38,4 @@ This vault organizes Current Affairs **topic-wise by UPSC GS Paper** so related 
   * Read & filed: **Minamata Convention on Mercury** → [[06-Science-Health-and-Environment#Minamata Convention on Mercury]]
   * Read & filed: **Malus and Clawback Provisions (Executive Accountability & RBI 2019 Rules)** → [[05-Economy-and-Infrastructure#Malus and Clawback Provisions (Executive Accountability & RBI 2019 Rules)]]
   * Read & filed: **Bromate, PAHs & FSSAI Packaged Water Regulation** → [[06-Science-Health-and-Environment#Bromate, PAHs & FSSAI Packaged Water Regulation]]
+  * Read & filed: **NAVYA 2.0 (Vocational Training for Young Women & Adolescent Girls)** → [[03-Social-Justice-and-Schemes#NAVYA 2.0 (Vocational Training for Young Women & Adolescent Girls)]]

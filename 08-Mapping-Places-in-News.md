@@ -20,6 +20,8 @@ tags:
 * **Chaubatia (Uttarakhand):** Hosted the **2026 edition** of the India–UAE **Mountain Guardian** Army exercise. [[04-International-Relations#India–UAE Joint Defence Cooperation Committee (14th JDCC) & Bilateral Ties]] ^chaubatia-uttarakhand
 * **Malappuram (Keralam):** Location of severe autoimmune kidney disorder case (*membranous nephropathy*) from mercury-laced fairness cream (**12,500 ppm**), triggering Keralam's statewide **Operation Saundarya** crackdown. [[06-Science-Health-and-Environment#Cosmetics Regulation in India, Operation Saundarya & Mercury Limits]] ^malappuram-keralam
 * **Goa:** Bisleri packaged drinking water plant sample exceeded **FSSAI** **bromate** limit (**12 µg/L**) and contained **PAHs**, leading to prosecution. [[06-Science-Health-and-Environment#Bromate, PAHs & FSSAI Packaged Water Regulation]] ^goa-fssai
+* **Haridwar (Uttarakhand):** **Uttarakhand Sanskrit Academy Auditorium** hosted the launch of **NAVYA 2.0** (28 Nov 2026). [[03-Social-Justice-and-Schemes#NAVYA 2.0 (Vocational Training for Young Women & Adolescent Girls)]] ^haridwar-uttarakhand
+* **Sonbhadra (Uttar Pradesh):** Aspirational District where the **NAVYA 1.0** pilot launched (24 June 2025). [[03-Social-Justice-and-Schemes#NAVYA 2.0 (Vocational Training for Young Women & Adolescent Girls)]] ^sonbhadra-up
 
 ---
 
