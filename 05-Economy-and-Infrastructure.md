@@ -32,6 +32,19 @@ tags:
 
 ## Infrastructure, Aviation & Logistics
 
+### Greenfield Airport at Doloo, Silchar (Assam) & Greenfield vs. Brownfield Projects
+* **What & Why:** Union Cabinet approved a new **Greenfield Airport at Doloo, Silchar (Assam)** at an estimated cost of **₹2,014 crore** to boost air connectivity, tourism, jobs, and exports in the **Barak Valley** *(Audio: links with **UDAN** — Ude Desh ka Aam Nagrik regional connectivity scheme)*. *(30 Nov 2026)*
+* **Greenfield vs. Brownfield (Prelims Core Concept):**
+  * **Greenfield Project:** Built completely **from scratch** on fresh/undeveloped land where nothing existed earlier.
+  * **Brownfield Project:** Upgrading, retrofitting, or adding major new capacity (e.g., adding 2–3 new runways) to an **already existing** facility. *(Audio Trap: routine **repair & maintenance** does NOT count as a brownfield project).*
+* **Location & Strategic Role:** **Doloo** lies in **Cachar District, Assam**, the strategic heart of the **Barak Valley** — famous for **tea gardens**, **agro-based industries**, and **eco & cultural tourism** potential.
+* **Key Specs & Economic Benefits:**
+  * **Terminal:** **12,351 sq. m.** green terminal building for **800 peak-hour passengers** and **~10.10 lakh passengers/year**.
+  * **Runway:** **2,705 m × 45 m**, able to handle **Airbus A-320** aircraft.
+  * **Cargo & Exports:** Supports air cargo for **tea**, **bamboo products**, and **perishable horticultural produce**, strengthening regional supply chains and export opportunities.
+* **UPSC Prelims 2024 PYQ (Greenfield Airports):** Among **Donyi Polo Airport** (Arunachal Pradesh), **Kushinagar International Airport** (UP), and **Vijayawada International Airport** (AP) — only **1 and 2 (Donyi Polo & Kushinagar)** were built as **Greenfield** projects (*Vijayawada is Brownfield*).
+* **Map:** [[08-Mapping-Places-in-News#^doloo-silchar-assam|Doloo / Silchar (Cachar District, Barak Valley, Assam)]]
+
 ---
 
 ## Telecom, Digital Economy & Sectoral Regulation

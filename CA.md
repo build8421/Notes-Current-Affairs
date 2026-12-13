@@ -39,3 +39,5 @@ This vault organizes Current Affairs **topic-wise by UPSC GS Paper** so related 
   * Read & filed: **Malus and Clawback Provisions (Executive Accountability & RBI 2019 Rules)** → [[05-Economy-and-Infrastructure#Malus and Clawback Provisions (Executive Accountability & RBI 2019 Rules)]]
   * Read & filed: **Bromate, PAHs & FSSAI Packaged Water Regulation** → [[06-Science-Health-and-Environment#Bromate, PAHs & FSSAI Packaged Water Regulation]]
   * Read & filed: **NAVYA 2.0 (Vocational Training for Young Women & Adolescent Girls)** → [[03-Social-Justice-and-Schemes#NAVYA 2.0 (Vocational Training for Young Women & Adolescent Girls)]]
+  * Read & filed: **Greenfield Airport at Doloo, Silchar (Assam) & Greenfield vs. Brownfield Projects** → [[05-Economy-and-Infrastructure#Greenfield Airport at Doloo, Silchar (Assam) & Greenfield vs. Brownfield Projects]]
+  * Read & filed: **Indian Ocean Rim Association (IORA)** → [[04-International-Relations#Indian Ocean Rim Association (IORA)]]
