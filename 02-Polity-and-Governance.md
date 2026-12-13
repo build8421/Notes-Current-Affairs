@@ -44,6 +44,22 @@ tags:
 
 ## Fundamental Rights, Duties & Emergency Provisions
 
+### Right to Free Speech & Regulating Online Content
+* **What & Why:** **Supreme Court** discussions on **regulating online content** renewed focus on judicial limits over free speech *(Audio: free speech vs. regulation is a double-edged sword — unmonitored online content can cause real harm)*. *(30 Nov 2026 — Jan 2026 Prelims CA)*
+* **Constitutional Provisions:**
+  * **Article 19(1)(a):** Guarantees freedom of speech and expression **only to Indian citizens**.
+    * **Prelims Trap (Audio):** Only **5 Fundamental Rights Articles** belong **exclusively to Indian citizens** (not foreigners) — **Articles 15, 16, 19, 29, and 30** *(Articles 20 & 21 apply to both citizens and foreigners)*.
+  * **Qualified Right (Audio Trap):** Free speech is **not absolute** — it is a **"qualified right"** (subject to limits, a term UPSC may test instead of *"absolute"*).
+  * **Article 19(2) — 8 Reasonable Restrictions:** State can impose reasonable restrictions **exclusively on 8 grounds**: **sovereignty & integrity of India**, **security of the State**, **friendly relations with foreign States**, **public order**, **decency or morality**, **contempt of court**, **defamation**, and **incitement to an offence**.
+  * **Article 358 (National Emergency):** **Automatically suspends** Article 19 freedoms when a **National Emergency** is proclaimed on grounds of **war or external aggression**.
+* **Laws & Rules Regulating Speech / Online Content:**
+  * **Section 296 of Bharatiya Nyaya Sanhita (BNS), 2023:** Punishes any **obscene act**, or singing, reciting, or uttering any **obscene song or words** in or near a public place to the annoyance of others.
+  * **Section 69A of IT Act, 2000:** Lets the **Central Government** direct **intermediaries** (social media platforms) to **block public access** (or delete content) for **national sovereignty, security, or public order**.
+    * **Safe Harbour (Audio & Slide Note — Sec 79 / 79(b)):** Links to **Section 79** *"safe harbour"* rules granting intermediaries conditional protection only if they follow legal takedown/due-diligence duties.
+  * **IT Rules, 2021:** Requires **due diligence** by social media intermediaries, **first-originator traceability** for messaging platforms, and a **three-tier grievance redressal mechanism** (starting with **self-regulation**) for **digital news and OTT content**.
+  * **Contempt of Courts Act, 1971:** Empowers courts to punish **civil and criminal contempt**, including publications that **scandalise the court** or **interfere with the administration of justice**.
+    * **Prelims Trap (Audio):** **"Contempt of court"** is listed in Article 19(2) but **NOT defined in the Constitution** — it is defined under the **1971 Act**.
+
 ---
 
 ## Statutory, Regulatory & Quasi-Judicial Bodies

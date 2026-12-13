@@ -42,3 +42,4 @@ This vault organizes Current Affairs **topic-wise by UPSC GS Paper** so related 
   * Read & filed: **Greenfield Airport at Doloo, Silchar (Assam) & Greenfield vs. Brownfield Projects** → [[05-Economy-and-Infrastructure#Greenfield Airport at Doloo, Silchar (Assam) & Greenfield vs. Brownfield Projects]]
   * Read & filed: **Indian Ocean Rim Association (IORA)** → [[04-International-Relations#Indian Ocean Rim Association (IORA)]]
   * Read & filed: **TRAI Telecommunication Interconnection (RIO Amendment) Regulations, 2026** → [[05-Economy-and-Infrastructure#TRAI Telecommunication Interconnection (RIO Amendment) Regulations, 2026]]
+  * Read & filed: **Right to Free Speech & Regulating Online Content** → [[02-Polity-and-Governance#Right to Free Speech & Regulating Online Content]]
