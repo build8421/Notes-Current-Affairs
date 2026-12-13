@@ -47,6 +47,7 @@ tags:
 ---
 
 ## Statutory, Regulatory & Quasi-Judicial Bodies
+* **Cosmetics Regulation (Drugs & Cosmetics Act, 1940; Cosmetics Rules, 2020 — MoHFW):** **CDSCO** (headed by **DCGI**) licenses **imported** & **"new" cosmetics**; **State Drug Controllers (SLAs)** license **domestic manufacturing** & sampling; **BIS** sets technical safety/purity standards. → [[06-Science-Health-and-Environment#Cosmetics Regulation in India, Operation Saundarya & Mercury Limits]] *(30 Nov 2026)*
 
 ---
 

@@ -34,3 +34,5 @@ This vault organizes Current Affairs **topic-wise by UPSC GS Paper** so related 
   * Read & filed: **Boita Bandana Festival, Bali Jatra & Khudurukuni Osha** → [[01-Art-and-Culture#Boita Bandana Festival, Bali Jatra & Khudurukuni Osha]]
   * Read & filed: **India's First Chief Justices of India Museum & Office of CJI** → [[02-Polity-and-Governance#India's First Chief Justices of India Museum & Office of CJI]]
   * Read & filed: **India–UAE Joint Defence Cooperation Committee (14th JDCC) & Bilateral Ties** → [[04-International-Relations#India–UAE Joint Defence Cooperation Committee (14th JDCC) & Bilateral Ties]]
+  * Read & filed: **Cosmetics Regulation in India, Operation Saundarya & Mercury Limits** → [[06-Science-Health-and-Environment#Cosmetics Regulation in India, Operation Saundarya & Mercury Limits]]
+  * Read & filed: **Minamata Convention on Mercury** → [[06-Science-Health-and-Environment#Minamata Convention on Mercury]]
