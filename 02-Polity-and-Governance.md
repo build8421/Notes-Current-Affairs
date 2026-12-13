@@ -63,6 +63,26 @@ tags:
 ---
 
 ## Statutory, Regulatory & Quasi-Judicial Bodies
+
+### Central Vigilance Commission (CVC)
+* **What & Why:** **Shri Praveen Vashista, IPS** (Bihar cadre, 1991 batch) appointed as **Vigilance Commissioner** in the **CVC**. *(30 Nov 2026 — Jan 2026 Prelims CA)*
+* **Origin & Legal Status (Prelims Trap):**
+  * Set up in **1964** by an **executive resolution** of the Central Government on the **Santhanam Committee on Prevention of Corruption (1962–64)** recommendations *(Audio: alongside Sanyal Committee → Contempt of Courts Act)*.
+  * Conferred **statutory status** later via the **Central Vigilance Commission Act, 2003** *(Audio Trap: NOT statutory at birth)*.
+  * **Neither a constitutional body nor an investigating agency** of its own; acts as the **apex vigilance institution** free from executive control.
+* **Composition & Appointment:**
+  * **Max 3 members:** **1 Central Vigilance Commissioner (Chairperson)** + **not more than 2 Vigilance Commissioners (Members)**.
+  * Appointed by the **President** (by warrant under hand and seal) on the recommendation of a **3-member committee**: **Prime Minister** + **Union Minister of Home Affairs** + **Leader of the Opposition in the Lok Sabha**.
+* **Tenure, Post-Retirement Bar & Removal:**
+  * **4 years** or until **age 65**, whichever is earlier *(Audio Trap: **4 years**, not 5 or 6 years)*.
+  * **Ineligible for further employment** under either Central or State Governments after leaving office.
+  * Removed by the **President** for **proved misbehaviour or incapacity** **only after the Supreme Court** (on a **President's reference**) holds an inquiry and recommends removal.
+* **Jurisdiction, Powers & Reporting:**
+  * Covers **All India Services** (Union affairs), **Group A** Central Govt officers, and senior officers of **Public Sector Banks, PSUs, Insurance Companies, and Statutory Corporations**.
+  * Has **Civil Court powers** during inquiries, but **no independent investigative wing** — gets inquiries conducted via **CBI** or departmental **Chief Vigilance Officers (CVOs)**.
+  * Advice is **advisory in nature**; submits an **Annual Report** to the **President**, who lays it before **each House of Parliament**.
+
+#### Cross-References (Statutory & Regulatory Bodies)
 * **Cosmetics Regulation (Drugs & Cosmetics Act, 1940; Cosmetics Rules, 2020 — MoHFW):** **CDSCO** (headed by **DCGI**) licenses **imported** & **"new" cosmetics**; **State Drug Controllers (SLAs)** license **domestic manufacturing** & sampling; **BIS** sets technical safety/purity standards. → [[06-Science-Health-and-Environment#Cosmetics Regulation in India, Operation Saundarya & Mercury Limits]] *(30 Nov 2026)* ^cosmetics-regulators
 * **FSSAI (Food Safety & Standards Act, 2006):** **Statutory body**; classifies packaged/mineral water as **"high-risk food"** (2011 Regulations, mandatory **NABL** testing) and removed prior **BIS certification** in **Oct 2024** for single-window licensing. → [[06-Science-Health-and-Environment#Bromate, PAHs & FSSAI Packaged Water Regulation]] *(30 Nov 2026)* ^fssai-statutory-reform
 

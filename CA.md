@@ -43,3 +43,5 @@ This vault organizes Current Affairs **topic-wise by UPSC GS Paper** so related 
   * Read & filed: **Indian Ocean Rim Association (IORA)** → [[04-International-Relations#Indian Ocean Rim Association (IORA)]]
   * Read & filed: **TRAI Telecommunication Interconnection (RIO Amendment) Regulations, 2026** → [[05-Economy-and-Infrastructure#TRAI Telecommunication Interconnection (RIO Amendment) Regulations, 2026]]
   * Read & filed: **Right to Free Speech & Regulating Online Content** → [[02-Polity-and-Governance#Right to Free Speech & Regulating Online Content]]
+  * Read & filed: **Central Vigilance Commission (CVC)** → [[02-Polity-and-Governance#Central Vigilance Commission (CVC)]]
+  * Read & filed: **NATGRID and the Architecture of Surveillance** → [[07-Internal-Security#NATGRID and the Architecture of Surveillance]]
