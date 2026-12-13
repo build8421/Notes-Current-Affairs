@@ -49,6 +49,17 @@ tags:
 
 ## Telecom, Digital Economy & Sectoral Regulation
 
+### TRAI Telecommunication Interconnection (RIO Amendment) Regulations, 2026
+* **What & When:** **TRAI** released the **Telecommunication Interconnection (Reference Interconnect Offer) (Amendment) Regulations, 2026**, effective **1 January 2027**, to modernise network interconnection and promote fair competition. *(30 Nov 2026)*
+* **Why & Objective:**
+  * Overhauls legacy **2002 RIO Regulations** for **transparent, non-discriminatory, and standardised** interconnection terms aligned with India's **modern licensing regime** and **packet-switched, IP-based telecom networks**.
+  * *(Audio context: Fixes call-drop and poor cross-network connectivity problems when calls connect from one telecom operator's network to another).*
+* **Key Features:**
+  * **30% Threshold for Significant Market Power (SMP):** An operator is designated **SMP** if it holds **≥30% share in any single parameter** within a service area — **Adjusted Gross Revenue (AGR)**, **subscriber base**, **voice call handling capacity**, or **traffic volume**.
+  * **Annual Segment-Wise Assessment:** Annual SMP evaluation across **4 segments** — **Wireline Access**, **Wireless Access**, **National Long Distance (NLD)**, and **International Long Distance (ILD)** (*designations stay valid until TRAI modifies them*).
+  * **Strict Timelines:** SMP operators must submit draft **Reference Interconnect Offer (RIO)** to **TRAI within 30 days** of designation, and publish the approved offer online **within 15 days**.
+  * **Graded Financial Disincentives:** Proportionate fines for delays or failures in **submitting, modifying, or publishing RIOs** or **reporting SMP data**, with a guaranteed **fair hearing beforehand**.
+
 ---
 
 ## Trade, External Sector & Agriculture

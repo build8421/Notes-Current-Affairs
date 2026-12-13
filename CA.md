@@ -41,3 +41,4 @@ This vault organizes Current Affairs **topic-wise by UPSC GS Paper** so related 
   * Read & filed: **NAVYA 2.0 (Vocational Training for Young Women & Adolescent Girls)** → [[03-Social-Justice-and-Schemes#NAVYA 2.0 (Vocational Training for Young Women & Adolescent Girls)]]
   * Read & filed: **Greenfield Airport at Doloo, Silchar (Assam) & Greenfield vs. Brownfield Projects** → [[05-Economy-and-Infrastructure#Greenfield Airport at Doloo, Silchar (Assam) & Greenfield vs. Brownfield Projects]]
   * Read & filed: **Indian Ocean Rim Association (IORA)** → [[04-International-Relations#Indian Ocean Rim Association (IORA)]]
+  * Read & filed: **TRAI Telecommunication Interconnection (RIO Amendment) Regulations, 2026** → [[05-Economy-and-Infrastructure#TRAI Telecommunication Interconnection (RIO Amendment) Regulations, 2026]]
