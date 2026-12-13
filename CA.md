@@ -36,3 +36,4 @@ This vault organizes Current Affairs **topic-wise by UPSC GS Paper** so related 
   * Read & filed: **India–UAE Joint Defence Cooperation Committee (14th JDCC) & Bilateral Ties** → [[04-International-Relations#India–UAE Joint Defence Cooperation Committee (14th JDCC) & Bilateral Ties]]
   * Read & filed: **Cosmetics Regulation in India, Operation Saundarya & Mercury Limits** → [[06-Science-Health-and-Environment#Cosmetics Regulation in India, Operation Saundarya & Mercury Limits]]
   * Read & filed: **Minamata Convention on Mercury** → [[06-Science-Health-and-Environment#Minamata Convention on Mercury]]
+  * Read & filed: **Malus and Clawback Provisions (Executive Accountability & RBI 2019 Rules)** → [[05-Economy-and-Infrastructure#Malus and Clawback Provisions (Executive Accountability & RBI 2019 Rules)]]
