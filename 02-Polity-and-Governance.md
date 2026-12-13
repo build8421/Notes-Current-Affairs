@@ -38,7 +38,7 @@ tags:
 * **Acting President Role:** Under the **President (Discharge of Functions) Act, 1969**, CJI acts as President if **both** President and Vice-President offices are vacant at the same time — **Prelims Trap (Audio):** happened **only once** (**Justice M. Hidayatullah**, **1969**).
 * **Historical Milestones:** First CJI — **H.J. Kania** | Longest-serving — **Y.V. Chandrachud** | Shortest-serving — **K.N. Singh (17 days)** | First Dalit CJI — **K.G. Balakrishnan** | **Prelims Trap (Audio):** **No woman CJI** yet.
 * **Constitutional Note (Audio):** Indian Constitution is called a **"lawyers' paradise"** because many lawyers drafted it, adding heavy technical terms and legalities.
-* **Cross-Refs & Map:** [[01-Art-and-Culture#Architecture, Museums & Heritage|CJI Museum ("Guardians of the Republic")]] | [[08-Mapping-Places-in-News#India|Sonipat (Haryana) — O.P. Jindal Global University]]
+* **Cross-Refs & Map:** [[01-Art-and-Culture#^cji-museum|CJI Museum ("Guardians of the Republic")]] | [[08-Mapping-Places-in-News#^sonipat-jgu|Sonipat (Haryana) — O.P. Jindal Global University]]
 
 ---
 
@@ -47,7 +47,8 @@ tags:
 ---
 
 ## Statutory, Regulatory & Quasi-Judicial Bodies
-* **Cosmetics Regulation (Drugs & Cosmetics Act, 1940; Cosmetics Rules, 2020 — MoHFW):** **CDSCO** (headed by **DCGI**) licenses **imported** & **"new" cosmetics**; **State Drug Controllers (SLAs)** license **domestic manufacturing** & sampling; **BIS** sets technical safety/purity standards. → [[06-Science-Health-and-Environment#Cosmetics Regulation in India, Operation Saundarya & Mercury Limits]] *(30 Nov 2026)*
+* **Cosmetics Regulation (Drugs & Cosmetics Act, 1940; Cosmetics Rules, 2020 — MoHFW):** **CDSCO** (headed by **DCGI**) licenses **imported** & **"new" cosmetics**; **State Drug Controllers (SLAs)** license **domestic manufacturing** & sampling; **BIS** sets technical safety/purity standards. → [[06-Science-Health-and-Environment#Cosmetics Regulation in India, Operation Saundarya & Mercury Limits]] *(30 Nov 2026)* ^cosmetics-regulators
+* **FSSAI (Food Safety & Standards Act, 2006):** **Statutory body**; classifies packaged/mineral water as **"high-risk food"** (2011 Regulations, mandatory **NABL** testing) and removed prior **BIS certification** in **Oct 2024** for single-window licensing. → [[06-Science-Health-and-Environment#Bromate, PAHs & FSSAI Packaged Water Regulation]] *(30 Nov 2026)* ^fssai-statutory-reform
 
 ---
 

@@ -27,7 +27,7 @@ tags:
 * **Multilateral Defence & Diplomacy:** Both participate in **Desert Flag** (*multilateral air exercise hosted by UAE*), **IORA** (*Indian Ocean Rim Association*), and **I2U2** (*India, Israel, UAE, USA*).
 * **Economic & Connectivity Pillars:** **CEPA** (*Comprehensive Economic Partnership Agreement*, effective **May 2022**) | **Local Currency Settlement (LCS)** system for direct **INR–AED** trade (*cuts reliance on US dollars*) | **UPI–Aani** digital payment linkage | **IMEC** (*India–Middle East–Europe Economic Corridor*).
 * **Strategic Geography & Diaspora:** Close to the **Strait of Hormuz** and **Gulf of Oman** — vital for India's **energy security**, **maritime domain awareness**, and welfare of **over 3.5 million Indian expatriates**.
-* **Cross-Refs & Map:** [[05-Economy-and-Infrastructure#Trade, External Sector & Agriculture|CEPA, INR–AED LCS, UPI–Aani & IMEC]] | [[07-Internal-Security#Counter-Terrorism, Border & Cyber Security|14th JDCC Defence Co-Production & Exercises]] | [[08-Mapping-Places-in-News#West Asia & Mediterranean|Abu Dhabi / Strait of Hormuz / Gulf of Oman]] | [[08-Mapping-Places-in-News#India|Chaubatia (Uttarakhand)]]
+* **Cross-Refs & Map:** [[05-Economy-and-Infrastructure#^india-uae-economy|CEPA, INR–AED LCS, UPI–Aani & IMEC]] | [[07-Internal-Security#^india-uae-security|14th JDCC Defence Co-Production & Exercises]] | [[08-Mapping-Places-in-News#^abu-dhabi-hormuz-oman|Abu Dhabi / Strait of Hormuz / Gulf of Oman]] | [[08-Mapping-Places-in-News#^chaubatia-uttarakhand|Chaubatia (Uttarakhand)]]
 
 ---
 

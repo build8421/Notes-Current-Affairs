@@ -31,7 +31,7 @@ Place notes into the matching subject file instead of dumping everything into `C
 ## 3. Clubbing & Merging Protocol
 * **Merge updates, don't duplicate:** If new material updates an already-covered topic, append a dated bullet (`* **Update (DD Mon YYYY):** ...`) inside that existing topic's `###` section.
 * **Club similar topics:** Place related topics under the same thematic `##` heading (e.g., all state festivals under *Festivals, Fairs & Maritime Traditions*). Add a new `##` heading only if no existing bucket fits.
-* **Cross-cutting topics:** File in the primary GS paper and add a one-line `[[File#Heading]]` cross-reference in secondary files (plus geographic pointers in `08-Mapping-Places-in-News.md`).
+* **Cross-cutting topics:** File in the primary GS paper and add a one-line cross-reference in secondary files (plus geographic pointers in `08-Mapping-Places-in-News.md`). Always link directly to the specific `###` subheading (`[[File#Subheading]]`) or, for a single bullet under a `##` heading, add an Obsidian block ID (`^block-id`) and link to `[[File#^block-id|Label]]`—never link to a broad `##` parent heading when targeting a specific item.
 * **Never delete existing curated notes** unless the user explicitly asks.
 
 ## 4. Note Style (Obsidian Markdown)

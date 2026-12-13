@@ -31,7 +31,24 @@ tags:
   * **State Licensing Authorities (SLAs):** **State Drug Controllers** grant **domestic manufacturing licenses** and run market surveillance/sampling.
   * **Bureau of Indian Standards (BIS):** Sets **technical safety, purity, and ingredient standards**.
 * **Prelims Trap (Audio):** Don't mix up **70 ppm** (preservative cap for **eye-area cosmetics** only) with the **1 ppm** ban for skin-lightening products, or **CDSCO/DCGI** (imports & new cosmetics) with **SLAs** (domestic manufacturing licenses).
-* **Cross-Refs & Map:** [[#Minamata Convention on Mercury]] | [[02-Polity-and-Governance#Statutory, Regulatory & Quasi-Judicial Bodies|CDSCO, DCGI, SLAs & BIS]] | [[08-Mapping-Places-in-News#India|Malappuram (Keralam)]]
+* **Cross-Refs & Map:** [[#Minamata Convention on Mercury]] | [[02-Polity-and-Governance#^cosmetics-regulators|CDSCO, DCGI, SLAs & BIS]] | [[08-Mapping-Places-in-News#^malappuram-keralam|Malappuram (Keralam)]]
+
+### Bromate, PAHs & FSSAI Packaged Water Regulation
+* **What & Why:** **FSSAI** approved prosecution against **Bisleri International Pvt. Ltd.** under the **Food Safety and Standards Act, 2006** after a packaged drinking water sample from its **Goa plant** exceeded the **bromate** limit (**12 µg/L** vs. **10 µg/L**) and was declared unsafe by a **Referral Food Laboratory** due to **Polycyclic Aromatic Hydrocarbons (PAHs)**. *(30 Nov 2026)*
+* **FSSAI Status (Audio Prelims):** Established under the **Food Safety and Standards Act, 2006** → **statutory body**.
+* **Bromate:**
+  * **Origin:** **Inorganic disinfection by-product** formed during **drinking water treatment** when **ozone** reacts with **naturally occurring bromide ions** in source water.
+  * **Health Impact:** **IARC** classifies bromate as **possibly carcinogenic to humans (Group 2B)**; acute high exposure causes **kidney injury**, **gastrointestinal distress**, **haemolytic anaemia**, and **hearing loss**.
+  * **Limit (Prelims):** Both **WHO** and **FSSAI** set a maximum limit of **10 µg/L (0.01 mg/L)** in packaged drinking water.
+* **Polycyclic Aromatic Hydrocarbons (PAHs):**
+  * **Origin:** **Organic pollutants** with **multiple fused aromatic rings**, created mainly by **incomplete combustion** of **coal, oil, wood, or garbage**.
+  * **Water Pathways:** Enter drinking water via **industrial effluents**, **atmospheric deposition**, **contaminated soil runoff**, or **leaching** *(seeping into water)* from old **coal-tar and bituminous pipe linings**.
+  * **Cancer Risk & Limits (Prelims):** Many PAHs are **mutagenic and carcinogenic** — **Benzo[a]pyrene** is **IARC Group 1 (carcinogenic to humans)**. **FSSAI** mandates PAHs be **"not detectable"** in packaged drinking water (**WHO** guideline for **Benzo[a]pyrene**: **0.7 µg/L**).
+* **Packaged Water Rules & Reform:**
+  * **High-Risk Food Category:** Under **Food Safety and Standards (Food Products Standards and Food Additives) Regulations, 2011**, **Packaged Drinking Water (Regulation 2.10.8)** and **Natural Mineral Water (Regulation 2.10.7)** are classified by **FSSAI** as **"high-risk food"**, requiring **mandatory periodic NABL-accredited lab testing**.
+  * **BIS Certification Reform (Oct 2024):** **FSSAI** ended mandatory prior **BIS certification** for packaged drinking water and mineral water, shifting licensing and enforcement under **FSSAI's single-window regime**.
+* **Prelims Trap:** **Bromate** is **inorganic** (**IARC Group 2B**, limit **10 µg/L**); **PAHs** are **organic** (**Benzo[a]pyrene = IARC Group 1**, FSSAI limit **"not detectable"**, WHO **0.7 µg/L**).
+* **Cross-Refs & Map:** [[02-Polity-and-Governance#^fssai-statutory-reform|FSSAI Statutory Status & Oct 2024 Reform]] | [[08-Mapping-Places-in-News#^goa-fssai|Goa]]
 
 ---
 

@@ -15,15 +15,16 @@ tags:
 ---
 
 ## India
-* **Cuttack / Mahanadi River (Odisha):** **Gadagadia Ghata** hosts **Bali Jatra** & **Boita Bandana** (Kartik Purnima). [[01-Art-and-Culture#Boita Bandana Festival, Bali Jatra & Khudurukuni Osha]]
-* **Sonipat (Haryana):** **O.P. Jindal Global University (JGU)** hosts **"Guardians of the Republic"** (India's first Chief Justices of India Museum). [[02-Polity-and-Governance#India's First Chief Justices of India Museum & Office of CJI]]
-* **Chaubatia (Uttarakhand):** Hosted the **2026 edition** of the India–UAE **Mountain Guardian** Army exercise. [[04-International-Relations#India–UAE Joint Defence Cooperation Committee (14th JDCC) & Bilateral Ties]]
-* **Malappuram (Keralam):** Location of severe autoimmune kidney disorder case (*membranous nephropathy*) from mercury-laced fairness cream (**12,500 ppm**), triggering Keralam's statewide **Operation Saundarya** crackdown. [[06-Science-Health-and-Environment#Cosmetics Regulation in India, Operation Saundarya & Mercury Limits]]
+* **Cuttack / Mahanadi River (Odisha):** **Gadagadia Ghata** hosts **Bali Jatra** & **Boita Bandana** (Kartik Purnima). [[01-Art-and-Culture#Boita Bandana Festival, Bali Jatra & Khudurukuni Osha]] ^cuttack-mahanadi
+* **Sonipat (Haryana):** **O.P. Jindal Global University (JGU)** hosts **"Guardians of the Republic"** (India's first Chief Justices of India Museum). [[02-Polity-and-Governance#India's First Chief Justices of India Museum & Office of CJI]] ^sonipat-jgu
+* **Chaubatia (Uttarakhand):** Hosted the **2026 edition** of the India–UAE **Mountain Guardian** Army exercise. [[04-International-Relations#India–UAE Joint Defence Cooperation Committee (14th JDCC) & Bilateral Ties]] ^chaubatia-uttarakhand
+* **Malappuram (Keralam):** Location of severe autoimmune kidney disorder case (*membranous nephropathy*) from mercury-laced fairness cream (**12,500 ppm**), triggering Keralam's statewide **Operation Saundarya** crackdown. [[06-Science-Health-and-Environment#Cosmetics Regulation in India, Operation Saundarya & Mercury Limits]] ^malappuram-keralam
+* **Goa:** Bisleri packaged drinking water plant sample exceeded **FSSAI** **bromate** limit (**12 µg/L**) and contained **PAHs**, leading to prosecution. [[06-Science-Health-and-Environment#Bromate, PAHs & FSSAI Packaged Water Regulation]] ^goa-fssai
 
 ---
 
 ## West Asia & Mediterranean
-* **Abu Dhabi (UAE) / Strait of Hormuz / Gulf of Oman:** **Abu Dhabi** hosted the **14th India–UAE JDCC** (Nov 2026); proximity to the **Strait of Hormuz** and **Gulf of Oman** underpins India's energy security, maritime awareness, and **IMEC** connectivity. [[04-International-Relations#India–UAE Joint Defence Cooperation Committee (14th JDCC) & Bilateral Ties]]
+* **Abu Dhabi (UAE) / Strait of Hormuz / Gulf of Oman:** **Abu Dhabi** hosted the **14th India–UAE JDCC** (Nov 2026); proximity to the **Strait of Hormuz** and **Gulf of Oman** underpins India's energy security, maritime awareness, and **IMEC** connectivity. [[04-International-Relations#India–UAE Joint Defence Cooperation Committee (14th JDCC) & Bilateral Ties]] ^abu-dhabi-hormuz-oman
 
 ---
 
