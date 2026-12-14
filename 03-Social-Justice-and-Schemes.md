@@ -33,6 +33,9 @@ tags:
   * **Digital Tracking:** Real-time tracking of **attendance**, **certification**, **digitally verifiable credentials**, and **1-year post-certification tracking** of graduates.
 * **Map:** [[08-Mapping-Places-in-News#^haridwar-uttarakhand|Haridwar (Uttarakhand)]] | [[08-Mapping-Places-in-News#^sonbhadra-up|Sonbhadra (Uttar Pradesh)]]
 
+#### Cross-References (Women & Child)
+* **PANKHUDI Portal (MWCD):** Single-window **CSR** & partnership portal uniting **NRIs, NGOs, corporates, and govt agencies** for **nutrition, health, ECCE, and child welfare**. → [[03-Social-Justice-and-Schemes#PANKHUDI Portal (MWCD CSR & Partnership Platform)]] *(30 Nov 2026)* ^pankhudi-wcd
+
 ---
 
 ## Skill Development, Education & Livelihoods
@@ -41,3 +44,10 @@ tags:
 ---
 
 ## Digital Portals, CSR & Welfare Delivery
+
+### PANKHUDI Portal (MWCD CSR & Partnership Platform)
+* **What & Ministry:** Launched by the **Ministry of Women and Child Development (MWCD)** as an integrated **Corporate Social Responsibility (CSR)** and **partnership facilitation single-window digital platform**. *(30 Nov 2026 — Jan 2026 Prelims CA)*
+* **Prelims Trap (Audio):** **"PANKHUDI"** has **no full form** (unlike NAVYA); it relates to **children's welfare** (*pankhudi*).
+* **Stakeholders Connected:** Brings together **individuals**, **Non-Resident Indians (NRIs)**, **Non-Governmental Organisations (NGOs)**, **corporate entities**, and **government agencies** *(Audio: helps companies meet their **2% CSR** mandate easily by matching them directly with verified NGOs, care, and health institutions)*.
+* **Thematic Areas:** Streamlines and unifies **voluntary and institutional contributions** across **nutrition**, **health**, **Early Childhood Care and Education (ECCE)**, and **child welfare**.
+* **Objective:** Strengthen coordination, transparency, and structured stakeholder participation in **women and child development** initiatives.

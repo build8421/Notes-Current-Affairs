@@ -64,3 +64,5 @@ tags:
 
 ## Trade, External Sector & Agriculture
 * **India–UAE Economic & Payment Pillars:** **CEPA** (May 2022), **Local Currency Settlement (INR–AED)**, **UPI–Aani** linkage, and **IMEC**. → [[04-International-Relations#India–UAE Joint Defence Cooperation Committee (14th JDCC) & Bilateral Ties]] *(30 Nov 2026)* ^india-uae-economy
+* **India–EU FTA ("Mother of All Deals"):** EU cuts tariffs on **>99%** Indian exports by value (**70.4%** lines at 0% immediately; **$35B** labour-intensive boost); India cuts **92.1%** lines (autos **110%→10%** under **250k TRQ**); excludes **dairy, cereals, poultry, sugar, soymeal**; preserves **Patents Act 1970** (no TRIPS-Plus); **CBAM not exempted** (MFN flexibility + **€500M** green fund). → [[04-International-Relations#India–EU Free Trade Agreement ("Mother of All Deals")]] *(30 Nov 2026)* ^india-eu-fta
+* **Bulgaria 21st Eurozone Member:** Adopted the euro under the **Maastricht Treaty (1992)** monetary framework to boost trade, market transparency, and investment. → [[04-International-Relations#Bulgaria Becomes 21st Member of the Eurozone]] *(30 Nov 2026)* ^bulgaria-eurozone

@@ -46,10 +46,93 @@ tags:
   * **All 23 Members:** Australia, Bangladesh, Comoros, France (*via Réunion*), India, Indonesia, Iran, Kenya, Madagascar, Malaysia, Maldives, Mauritius, Mozambique, Oman, Seychelles, Singapore, Somalia, South Africa, Sri Lanka, Tanzania, Thailand, UAE, and Yemen.
 * **Map:** [[08-Mapping-Places-in-News#^ebene-mauritius|Ebène (Mauritius)]] | [[08-Mapping-Places-in-News#^reunion-france|Réunion (France, Indian Ocean)]]
 
+### China's Global Governance Initiative (GGI)
+* **What & When:** Proposed by Chinese President **Xi Jinping** on **1 September 2025** at the **25th Shanghai Cooperation Organization (SCO) Tianjin Summit**, marking the **80th anniversary of the UN**. *(30 Nov 2026 — Jan 2026 Prelims CA)*
+* **Part of Four Global Initiatives (Prelims Chronology):** **4th** major Chinese global framework, after:
+  1. **Global Development Initiative (GDI, 2021)**
+  2. **Global Security Initiative (GSI, 2022)**
+  3. **Global Civilization Initiative (GCI, 2023)**
+  4. **Global Governance Initiative (GGI, 2025)**
+* **Core Objective:** Reform and restructure global governance bodies (**UN, WTO, World Bank**, etc.) to be more **inclusive, representative, equitable, and people-centred** *(Audio: echoes **BRICS** reform themes)*.
+* **Five Core Commitments:**
+  1. **Sovereign Equality:** Respect sovereignty and non-interference of all states regardless of size/wealth; raise **Global South** representation.
+  2. **International Rule of Law:** Uphold the **UN Charter** and apply international rules uniformly without **double standards**.
+  3. **Multilateralism:** Strengthen the **UN** as the core multilateral platform and reject unilateralism or exclusionary blocs.
+  4. **People-Centered Approach:** Focus reforms on tangible welfare gains, shared prosperity, and human dignity.
+  5. **Real Results:** Prioritise coordinated, action-oriented solutions over mere rhetoric.
+* **Map:** [[08-Mapping-Places-in-News#^tianjin-china|Tianjin (China)]]
+
+### Bulgaria Becomes 21st Member of the Eurozone
+* **What & Why:** **Bulgaria** officially adopted the **euro**, becoming the **21st member of the Eurozone**, nearly **20 years** after joining the EU. *(30 Nov 2026 — Jan 2026 Prelims CA)*
+* **Maastricht Treaty (1992) & Eurozone:** Also called the **Treaty on European Union** — created the EU framework for a common **Economic and Monetary Union**, euro as single legal tender, **European Central Bank (ECB)** unified central banking, and **Eurozone** (*EU Member States using the euro as common currency*).
+* **Rationale:** Boosts trade, improves market transparency, attracts investment into Bulgaria (**EU's poorest member state**), deepens Western/EU integration, and reduces **Russian economic influence**.
+* **Map & Black Sea Traps (Audio):** **Bulgaria (Sofia)** borders **Romania, Serbia, North Macedonia, Greece, Turkey**, and the **Black Sea**. **Moldova** does **NOT** touch the Black Sea; **Kerch Strait** links **Sea of Azov** to **Black Sea**; **Sea of Marmara** links Black Sea to **Aegean Sea**. → [[08-Mapping-Places-in-News#^bulgaria-black-sea|Bulgaria & Black Sea]]
+
+### BRICS Plus Naval Exercise ("Will for Peace 2026")
+* **What & Where:** Hosted by **South Africa** off **Simon's Town Naval Base** (near **Cape Town, Western Cape**); rebranded **3rd edition** of the trilateral **"Mosi" series** (earlier **2019** & **2023** by **South Africa, China, Russia**). *(30 Nov 2026 — Jan 2026 Prelims CA)*
+* **Theme:** *"Joint Actions to Ensure the Safety of Key Shipping Lanes and Maritime Economic Activities"*.
+* **Participants vs. Observers (Prelims):**
+  * **Active (5):** **South Africa**, **China** (*lead coordinator*), **Russia**, **Iran**, and **UAE**.
+  * **Observers (4):** **Brazil**, **Egypt**, **Ethiopia**, and **Indonesia**.
+* **India's Stance (Prelims Trap):** India **completely opted out** — declined **both** active participation and observer status. **MEA** clarified it is a host-led drill, **not** an institutionalized BRICS activity — reflecting India's **strategic autonomy**, opposition to turning BRICS into a **military / anti-Western bloc**, and caution on joint military drills with **China**.
+* **Cross-Ref & Map:** [[07-Internal-Security#^brics-naval-2026|BRICS Plus Naval Exercise]] | [[08-Mapping-Places-in-News#^simons-town-sa|Simon's Town (Cape Town, South Africa)]]
+
+### Spain Joins Indo-Pacific Oceans Initiative (IPOI)
+* **What & When:** **Spain** formally joined **IPOI** on **21 January 2026** (Spanish FM **José Manuel Albares** handed signed Declaration of Accession to EAM **Dr. S. Jaishankar** in New Delhi), joining European peers **France, UK, Germany, and Italy**. *(30 Nov 2026 — Jan 2026 Prelims CA)*
+* **India–Spain Ties:** Marked **70 years of diplomatic relations**, the **2026 India–Spain Dual Year of Culture, Tourism, and Artificial Intelligence**, and reviewed the **Tata–Airbus C-295** aircraft plant in **Vadodara, Gujarat** (first made-in-India aircraft slated to roll out in 2026).
+* **About IPOI (Prelims Core):**
+  * Launched by PM **Narendra Modi** on **4 November 2019** at the **14th East Asia Summit (EAS)** in **Bangkok, Thailand**.
+  * **Open, non-treaty-based, voluntary global initiative** — creates **no new secretariat**, **no legally binding obligations**, and **no military alliance**.
+  * Builds on India's **SAGAR (2015)** (*Security and Growth for All in the Region*) doctrine and aligns with the **ASEAN Outlook on the Indo-Pacific (AOIP)** for a free, open, inclusive, rules-based Indo-Pacific.
+  * **7 Thematic Pillars:** (1) **Maritime Security**, (2) **Maritime Ecology**, (3) **Maritime Resources**, (4) **Capacity Building & Resource Sharing**, (5) **Disaster Risk Reduction & Management**, (6) **Science, Technology & Academic Cooperation**, (7) **Trade, Connectivity & Maritime Transport**.
+* **Map:** [[08-Mapping-Places-in-News#^bangkok-thailand|Bangkok (Thailand)]] | [[08-Mapping-Places-in-News#^vadodara-gujarat|Vadodara (Gujarat — C-295 Plant)]]
+
 ---
 
 ## Trade Agreements, Connectivity & Economic Diplomacy
 
+### India–EU Free Trade Agreement ("Mother of All Deals")
+* **What & Why:** **India–EU FTA** (earlier **BTIA** — Bilateral Trade and Investment Agreement, negotiated since **2007**) finalized after ~2 decades; dubbed the **"Mother of All Deals"** (legal scrubbing ~4–5 months, signing later in year, effect expected early next year). *(30 Nov 2026 — Jan 2026 Prelims CA)*
+* **Tariff Elimination & Cuts (Prelims Numbers):**
+  * **EU Commitments:** Eliminates/reduces tariffs on **>99%** of Indian merchandise exports by value; immediate **0% duty** on **70.4%** of tariff lines (immediately benefiting **$35 billion** of labour-intensive exports).
+  * **India Commitments:** Eliminates/reduces tariffs on **92.1%** of tariff lines (covering **96.6%–97.5%** of EU exports) — **49.6%** eliminated immediately and **39.5%** phased out over **5–10 years**.
+  * **Audio Concept (Tax vs. Tariff):** **Tax** is collected broadly on income/profits/transactions; **Tariff** is a duty on **imported goods** to protect domestic producers.
+* **Sector Gains (Who Gains What):**
+  * **For India (0% duty):** Marine (up to 26%→0%), Chemicals (12.8%→0%), Leather & footwear (17%→0%), Plastic & rubber (6.5%→0%), Textiles & apparel (12%→0%), Base metals (10%→0%), Gems & jewellery (4%→0%), Railway/aircraft/ships (7.7%→0%), Furniture & light consumer goods (10.5%→0%), Toys & Sports goods (4.7%→0%).
+  * **For EU:** Motor vehicles (**110% → 10%** under an annual **TRQ of 250,000 vehicles**), Wine (**150% → 20% premium / 30% medium**), Spirits (up to 150%→40%), Beer (110%→50%), Olive oil (up to 45%→0%), Kiwis & pears (33%→10% in-quota), Machinery/electrical (up to 44%→0% most), Aircraft/spacecraft (up to 11%→0% most), Iron & steel (up to 22%→0% most), Pharma (11%→0% most), Processed food — bread, biscuit, pasta, chocolate, pet-food (up to 50%→0%).
+* **Safeguards, Services, IPR & Sustainability:**
+  * **Agricultural Safeguards (Prelims Trap):** Sensitive sectors **excluded** to protect domestic farmers — **dairy, cereals, poultry, sugar, and soymeal**.
+  * **Geographical Indications (GIs):** Parallel pact protects regional products (e.g., **Indian Basmati rice & Alphonso mangoes**; **European wines & cheeses**).
+  * **Services & Digital Trade:** EU opened **144** services sub-sectors; India opened **102**; **bans mandatory source-code transfer** for market access.
+  * **Mode 4 Mobility & AYUSH:** **3-year visas** for intra-corporate transferees, wider access for contractual service suppliers/independent professionals, and **AYUSH practitioners** can practice under home titles in unregulated EU states.
+  * **Social Security Agreements (SSAs):** Bilateral SSAs across all **27 EU states** within **5 years** to prevent double social security tax on Indian workers.
+  * **IPR & Generics:** India resisted **"TRIPS-Plus"** rules (patent term extensions, data exclusivity), protecting **Indian Patents Act, 1970** & generic drug exports.
+  * **CBAM & Non-Tariff Hurdles (Prelims Trap):** India is **NOT exempted** from **CBAM** (*Carbon Border Adjustment Mechanism*), though it got **MFN assurance** on carbon-price flexibility (matching US flexibility), a **€500 million green transition fund**, and a rebalancing mechanism against non-tariff barriers. Indian exports must still comply with strict EU **SPS** norms, **EU Deforestation Regulation (EUDR)**, and **Corporate Sustainability Due Diligence Directive (CSDDD)**.
+* **Cross-Ref:** [[05-Economy-and-Infrastructure#^india-eu-fta|India–EU FTA Sector & Tariff Summary]]
+
 ---
 
 ## Global Geopolitics, Doctrines & Conflicts
+
+### Monroe Doctrine (1823) & Venezuela Intervention
+* **What & Why:** US military operation in **Venezuela** (**Operation Absolute Resolve**), capturing President **Nicolás Maduro**, was justified under a **"Trump Corollary"** to the **Monroe Doctrine (1823)** — signalling sharp US interventionism in Latin America. *(30 Nov 2026 — Jan 2026 Prelims CA)*
+* **Origin:** Stated by US President **James Monroe** in his annual message to Congress on **2 December 1823**.
+* **Four Core Principles:**
+  * **No Future Colonization:** Declared **North & South America** closed to further **European colonization** or territorial expansion.
+  * **Non-Interference in Americas:** Warned **European powers** that extending their political systems or oppressing independent Western Hemisphere nations is a **hostile act** against the US.
+  * **Reciprocal Non-Intervention:** Pledged the **US** would stay out of internal affairs, political systems, and wars of **European powers**.
+  * **Respect for Existing Colonies:** Pledged **non-interference** with existing European colonies/dependencies in the Americas (e.g., **British Canada**, **Spanish Cuba**).
+* **Spheres of Influence (Prelims):** Created a sharp divide between the **"Old World" (Europe)** and **"New World" (the Americas)**, making the **Western Hemisphere** the US sphere of influence.
+* **Roosevelt Corollary (1904):** Expanded by President **Theodore Roosevelt**, asserting US **"international police power"** to intervene in Latin American countries facing chronic instability or European debt collection.
+* **Map:** [[08-Mapping-Places-in-News#^venezuela-caracas|Venezuela (Caracas & Borders)]]
+
+### Operation Hawkeye (US Airstrikes in Syria)
+* **What & Why:** US launched large-scale counter-terrorism airstrikes against **ISIS** targets across **Syria** under **Operation Hawkeye** after an ISIS ambush in **Palmyra** killed 2 US soldiers and 1 civilian interpreter. *(30 Nov 2026 — Jan 2026 Prelims CA)*
+* **Post-Assad Syria:** Conducted during Syria's political transition under an interim government led by President **Ahmed al-Sharaa** after the 13-year civil war (**2011–2024**).
+* **Objective:** Degrade ISIS networks, stop ISIS from exploiting the governance transition to regroup, and deter attacks on US and coalition personnel.
+* **India's Legal Stance on ISIS:** India bans the **Islamic State (IS)** and all its affiliates/manifestations as terrorist organizations under **UAPA, 1967** (*Unlawful Activities (Prevention) Act*).
+* **Geography & Borders (Syria & Palmyra — Slide & Audio):**
+  * **Palmyra:** Ancient oasis city in central Syria (**Homs Governorate**, **Syrian Desert**) between **Damascus** and **Euphrates River**; **UNESCO World Heritage Site**.
+  * **Syria's Borders (5 Countries + Sea):** North: **Turkey** | East: **Iraq** | South: **Jordan** | Southwest: **Israel (Golan Heights)** | West: **Lebanon** & **Mediterranean Sea**.
+  * **Rivers & Peak:** **Euphrates River** (flows from Turkey through Syria into Iraq), **Orontes River** (flows north into the Mediterranean), and **Mount Hermon** (highest point, along **Anti-Lebanon Mountains**).
+* **Cross-Ref & Map:** [[07-Internal-Security#^operation-hawkeye|Operation Hawkeye & UAPA 1967]] | [[08-Mapping-Places-in-News#^syria-palmyra|Syria & Palmyra]]
