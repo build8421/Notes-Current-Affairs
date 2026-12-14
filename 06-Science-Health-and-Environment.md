@@ -49,6 +49,7 @@ tags:
   * **BIS Certification Reform (Oct 2024):** **FSSAI** ended mandatory prior **BIS certification** for packaged drinking water and mineral water, shifting licensing and enforcement under **FSSAI's single-window regime**.
 * **Prelims Trap:** **Bromate** is **inorganic** (**IARC Group 2B**, limit **10 µg/L**); **PAHs** are **organic** (**Benzo[a]pyrene = IARC Group 1**, FSSAI limit **"not detectable"**, WHO **0.7 µg/L**).
 * **Cross-Refs & Map:** [[02-Polity-and-Governance#^fssai-statutory-reform|FSSAI Statutory Status & Oct 2024 Reform]] | [[08-Mapping-Places-in-News#^goa-fssai|Goa]]
+* **US Exit from WHO & IHR (2005):** US formally exited **WHO** on **22 Jan 2026** (WHO Constitution has **no withdrawal clause**); **WHO** (founded **7 April 1948**, HQ **Geneva**, **SEARO** in **New Delhi**) runs legally binding **International Health Regulations (IHR), 2005** for reporting **PHEICs**. → [[04-International-Relations#US Withdrawal from WHO & About WHO]] *(30 Nov 2026 — Jan 2026 Prelims CA)* ^who-withdrawal-ihr
 
 ---
 
@@ -65,3 +66,13 @@ tags:
 ---
 
 ## Science, Technology & Emerging Threats
+
+### Havana Syndrome
+* **What & Why:** In **January 2026**, international media reported that the **US Department of Defense (Pentagon)** secretly bought and tested a **pulsed radio-frequency / microwave device** able to trigger biological symptoms tied to **Havana Syndrome** — reopening debate on **directed-energy tech** after **2023** US intelligence reviews had called foreign adversary role *"very unlikely"*. *(30 Nov 2026 — Jan 2026 Prelims CA)*
+* **Origin & Term:** Group of unexplained **brain and hearing (neurological & auditory) symptoms** — called **Anomalous Health Incidents (AHIs)** by the US government — first reported in **late 2016** among **US and Canadian diplomatic staff** in **Havana, Cuba**.
+* **Symptoms:** Severe **headaches & migraines** | **dizziness, vertigo & nausea** | **ringing in ears (*tinnitus*)** | **memory loss & thinking difficulties** | **balance problems & vision issues** | in some cases, effects like **mild traumatic brain injury**.
+* **Security & Policy Impact:**
+  * Raises alarm over **new-age warfare** using **invisible directed-energy weapons** *(Audio: targeted waves/frequencies/signals; exact verified cause is still not officially settled in public domain)*.
+  * Highlights risks faced by **diplomats and intelligence officers** posted abroad.
+  * Prompted **compensation laws, medical tracking, and US congressional inquiries** — signalling **non-traditional, deniable weapons** in global security.
+* **Cross-Ref & Map:** [[07-Internal-Security#^havana-syndrome|Havana Syndrome (Directed-Energy Threats)]] | [[08-Mapping-Places-in-News#^havana-cuba|Havana (Cuba)]]

@@ -87,6 +87,38 @@ tags:
   * **7 Thematic Pillars:** (1) **Maritime Security**, (2) **Maritime Ecology**, (3) **Maritime Resources**, (4) **Capacity Building & Resource Sharing**, (5) **Disaster Risk Reduction & Management**, (6) **Science, Technology & Academic Cooperation**, (7) **Trade, Connectivity & Maritime Transport**.
 * **Map:** [[08-Mapping-Places-in-News#^bangkok-thailand|Bangkok (Thailand)]] | [[08-Mapping-Places-in-News#^vadodara-gujarat|Vadodara (Gujarat — C-295 Plant)]]
 
+### US Withdrawal from WHO & About WHO
+* **What & When:** The **United States** formally completed its exit from the **World Health Organization (WHO)** on **22 January 2026**, ending nearly **8 decades** of membership as a founding member. *(30 Nov 2026 — Jan 2026 Prelims CA)*
+* **Withdrawal Rule Trap (Prelims):** The **WHO Constitution (1948)** has **NO explicit withdrawal clause**.
+* **US 1948 Joint Resolution Conditions:** When joining in **1948** via a **Joint Resolution of Congress**, the US kept a right to withdraw on **2 conditions**: (1) **one-year advance notice**, and (2) **full payment of assessed financial dues** for the current fiscal year.
+* **Legal Debate:** Continues because the US exited **without clearing pending dues for 2024 and 2025**.
+* **Reasons Cited by US:** Alleged mishandling of the **COVID-19 pandemic**, lack of institutional transparency and independence, failure to carry out structural reforms, unfair financial burden on US taxpayers *(Audio: and alleged **bias toward China**)*.
+* **About WHO (Prelims Core):**
+  * **Founded:** **7 April 1948** (marked each year as **World Health Day**). **India is a founding member** *(Audio)*.
+  * **Headquarters:** **Geneva, Switzerland**; **6 regional offices**, including **South-East Asia Regional Office (SEARO)** in **New Delhi, India**.
+  * **Governance Bodies:** **World Health Assembly (WHA)** (*top decision-making body*) and **Executive Board**.
+  * **Key Framework:** **International Health Regulations (IHR), 2005** — **legally binding** rules requiring countries to report **Public Health Emergencies of International Concern (PHEIC)**.
+* **Cross-Ref & Map:** [[06-Science-Health-and-Environment#^who-withdrawal-ihr|WHO Withdrawal & IHR 2005]] | [[08-Mapping-Places-in-News#^geneva-switzerland|Geneva & Davos (Switzerland)]] | [[08-Mapping-Places-in-News#^new-delhi-searo|New Delhi (WHO SEARO)]]
+
+### Global Future Councils (GFCs) & World Economic Forum (WEF)
+* **What & When:** At the **WEF Annual Meeting in Davos** (**January 2026**), the **UAE** and **WEF** signed an **MoU** naming **Dubai** as the **host city** for annual meetings of the **Global Future Councils (GFCs)** for **5 years (2026–2030)**. *(30 Nov 2026 — Jan 2026 Prelims CA)*
+* **Parent Body:** **World Economic Forum (WEF)**.
+* **Structure & Term:** Runs in fixed **two-year terms** (*active **2025–2026 term**: March 2025 – December 2026*); has **37 thematic councils** bringing together **700+ experts** from **academia, business, government, civil society, and international organisations**.
+* **Key Themes (2025–26) & Role:** Plans future governance and emerging global solutions *(Audio)* across **AI & Frontier Technologies**, **GovTech & Digital Public Infrastructure**, **Geopolitics**, **Innovative Financing for Nature & Climate**, **Information Integrity**, **Quantum Computing**, and **Energy Transition**.
+* **Operating Principles:** (1) Cross-sector teamwork & systems thinking, (2) Fresh ideas & innovation, (3) Expert, evidence-based public–private cooperation.
+* **Nature of Body (Prelims Trap):** **NOT** an intergovernmental treaty body or UN agency — it is a **non-binding, private–public multistakeholder advisory network** whose policy work feeds directly into the **WEF Davos agenda**.
+* **About WEF (Prelims Core):**
+  * **Founded:** **1971** by **Klaus Schwab** (first called **European Management Forum**; renamed **WEF** in **1987**).
+  * **Headquarters:** **Cologny, Geneva (Switzerland)**.
+  * **Major WEF Reports (Prelims High-Yield):** **Global Risks Report**, **Global Gender Gap Report**, **Global Competitiveness Report**, **Travel & Tourism Development Index**, and **Fostering Effective Energy Transition (Energy Transition Index)**.
+* **Cross-Ref & Map:** [[05-Economy-and-Infrastructure#^wef-gfc-reports|WEF Key Reports & Global Future Councils]] | [[08-Mapping-Places-in-News#^dubai-gfc|Dubai (UAE)]] | [[08-Mapping-Places-in-News#^geneva-switzerland|Geneva / Cologny & Davos (Switzerland)]]
+
+### Weimar Triangle
+* **What & Why:** India's **Minister of External Affairs (EAM)** took part in **India's first-ever engagement** in the **Weimar Triangle**. *(30 Nov 2026 — Jan 2026 Prelims CA)*
+* **Members & Origin (Prelims):** Regional alliance of **France, Germany, and Poland**, set up in **1991** in the German city of **Weimar**.
+* **History & Aim:** Started as a forum to support **German–Polish reconciliation**; works to promote **European integration, political dialogue, peace, and security cooperation**.
+* **Map:** [[08-Mapping-Places-in-News#^weimar-germany|Weimar (Germany — France, Germany, Poland)]]
+
 ---
 
 ## Trade Agreements, Connectivity & Economic Diplomacy

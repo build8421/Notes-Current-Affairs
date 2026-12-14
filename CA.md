@@ -53,3 +53,7 @@ This vault organizes Current Affairs **topic-wise by UPSC GS Paper** so related 
   * Read & filed: **Operation Hawkeye (US Airstrikes in Syria)** → [[04-International-Relations#Operation Hawkeye (US Airstrikes in Syria)]]
   * Read & filed: **BRICS Plus Naval Exercise ("Will for Peace 2026")** → [[04-International-Relations#BRICS Plus Naval Exercise ("Will for Peace 2026")]]
   * Read & filed: **Spain Joins Indo-Pacific Oceans Initiative (IPOI)** → [[04-International-Relations#Spain Joins Indo-Pacific Oceans Initiative (IPOI)]]
+  * Read & filed: **US Withdrawal from WHO & About WHO** → [[04-International-Relations#US Withdrawal from WHO & About WHO]]
+  * Read & filed: **Global Future Councils (GFCs) & World Economic Forum (WEF)** → [[04-International-Relations#Global Future Councils (GFCs) & World Economic Forum (WEF)]]
+  * Read & filed: **Havana Syndrome** → [[06-Science-Health-and-Environment#Havana Syndrome]]
+  * Read & filed: **Weimar Triangle** → [[04-International-Relations#Weimar Triangle]]
