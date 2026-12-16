@@ -14,7 +14,7 @@ If the user simply types **`run`** (or `Run`), execute the full workflow automat
 * **Where to look:** Voice recordings (`YYYYMMDDHHMMSS.aac`, `.m4a`, `.mp3`) and class notes PDFs in `_inbox/` inside the vault. Always pick the **latest numbered `.aac` file** unless told otherwise.
   * *Example filenames in `_inbox/`:* older `20261212145824.aac`, newer `20261213000834.aac` (→ pick `20261213000834.aac`), paired with `Current Affairs (30th November)  Class Notes.pdf`.
 * **One-stop synthesis:** Match the topic from the voice recording to its corresponding PDF slide(s) and combine **all slide facts + all audio explanations/examples/Prelims traps** into a single complete revision note.
-* **Completeness:** Process the entire voice recording (chunking large audio files in scratch if needed so nothing at the end is truncated) and all relevant slides in the PDF.
+* **Completeness:** Process the entire voice recording (chunking large audio files in scratch if needed so nothing at the end is truncated) and **only** the matching slides covered by that recording (skip un-spoken slides if the recording stops early).
 
 ## 2. File Routing (By UPSC GS Paper)
 Place notes into the matching subject file instead of dumping everything into `CA.md`:
