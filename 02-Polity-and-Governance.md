@@ -85,6 +85,7 @@ tags:
 #### Cross-References (Statutory & Regulatory Bodies)
 * **Cosmetics Regulation (Drugs & Cosmetics Act, 1940; Cosmetics Rules, 2020 — MoHFW):** **CDSCO** (headed by **DCGI**) licenses **imported** & **"new" cosmetics**; **State Drug Controllers (SLAs)** license **domestic manufacturing** & sampling; **BIS** sets technical safety/purity standards. → [[06-Science-Health-and-Environment#Cosmetics Regulation in India, Operation Saundarya & Mercury Limits]] *(30 Nov 2026)* ^cosmetics-regulators
 * **FSSAI (Food Safety & Standards Act, 2006):** **Statutory body**; classifies packaged/mineral water as **"high-risk food"** (2011 Regulations, mandatory **NABL** testing) and removed prior **BIS certification** in **Oct 2024** for single-window licensing. → [[06-Science-Health-and-Environment#Bromate, PAHs & FSSAI Packaged Water Regulation]] *(30 Nov 2026)* ^fssai-statutory-reform
+* **SHANTI Act, 2025 & AERB Statutory Status:** Repeals **Atomic Energy Act, 1962** and **CLND Act, 2010**; gives **Atomic Energy Regulatory Board (AERB)** **statutory status**, sets up **Nuclear Damage Claims Commission** (appeals to **APTEL**), and allows licensed Indian private nuclear operators under **DAE (PMO)**. → [[05-Economy-and-Infrastructure#Bassi (Neemuch) Nuclear Power Project & SHANTI Act, 2025]] *(1 Dec 2026)* ^shanti-act-aerb
 
 ---
 

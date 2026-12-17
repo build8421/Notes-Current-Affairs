@@ -29,6 +29,20 @@ tags:
 ---
 
 ## Counter-Terrorism, Border & Cyber Security
+
+### JWALA MK-1 Anti-Drone Micro-Missile System
+* **What & Where:** **JWALA MK-1** anti-drone micro-missile system was successfully test-fired at the **Pokhran field firing ranges in Rajasthan**. *(1 Dec 2026)*
+* **Developer & Significance:** Built by Noida-based private defence firm **IG Defence**; India's **first private-sector autonomous Counter-Unmanned Aircraft System (CUAS) micro-missile** to physically intercept low-cost attack drones, surveillance UAVs, and loitering aerial threats *(Audio: solves cost asymmetry shown since the **Russia–Ukraine war** — using expensive conventional missiles against cheap drones is unsustainable)*.
+* **Range & AI Autonomy:** Stated operational range **up to 5 km**; integrated with **GRID** (*IG Defence's AI-powered mission autonomy and battle-management architecture*).
+* **Hard-Kill vs. Soft-Kill (Prelims Concept):**
+  * Unlike **electronic warfare / jamming ("soft-kill")** systems (such as IG Defence's **T-SHUL BEAM**) that disrupt signals or sensors, **JWALA MK-1** is a **hard-kill kinetic interceptor** that physically destroys incoming drones inside a multi-layered air defence grid.
+* **Technical Features:**
+  * Powered by a **dual-pulse solid rocket motor**.
+  * Uses **aerodynamic fin controls** to steer during flight.
+  * Carries a **pre-fragmented high-explosive warhead** and a **proximity fuse**, allowing detonation near a target without needing direct impact.
+* **Map:** [[08-Mapping-Places-in-News#^pokhran-rajasthan|Pokhran Field Firing Ranges (Rajasthan)]]
+
+#### Cross-References (Counter-Terrorism, Border & Cyber Security)
 * **14th India–UAE JDCC (Abu Dhabi, Nov 2026):** Focus on **co-development/co-production** of next-gen defence gear, **AI**, **cybersecurity**, **maritime safety**, and exercises (**Desert Cyclone**, **Mountain Guardian**, **Zayed Talwar**, **Desert Eagle**, **Desert Flag**). → [[04-International-Relations#India–UAE Joint Defence Cooperation Committee (14th JDCC) & Bilateral Ties]] *(30 Nov 2026)* ^india-uae-security
 * **Online Content Blocking & Intermediary Rules (Sec 69A IT Act 2000 & IT Rules 2021):** Central Govt can block public access for **sovereignty, security, or public order**; messaging **first-originator traceability** & **OTT 3-tier grievance mechanism**. → [[02-Polity-and-Governance#Right to Free Speech & Regulating Online Content]] *(30 Nov 2026)* ^online-content-it-act
 * **Operation Hawkeye (Syria):** US counter-terrorism airstrikes against **ISIS** after **Palmyra** ambush; India bans ISIS/affiliates as terrorist organizations under **UAPA, 1967**. → [[04-International-Relations#Operation Hawkeye (US Airstrikes in Syria)]] *(30 Nov 2026)* ^operation-hawkeye

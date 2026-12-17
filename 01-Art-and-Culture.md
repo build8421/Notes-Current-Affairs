@@ -34,3 +34,4 @@ tags:
 ---
 
 ## Literature, Performing Arts & GI-Tagged Traditions
+* **45th IITF 2026 ("Vikas aur Virasat"):** Theme paired development with traditional crafts & heritage; **ODOP Pavilion** showcased district-level **handicrafts, textiles, and regional cuisines** at **Bharat Mandapam, New Delhi**. → [[05-Economy-and-Infrastructure#45th India International Trade Fair (IITF) 2026]] *(1 Dec 2026)* ^iitf-2026-culture

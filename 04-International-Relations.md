@@ -119,6 +119,9 @@ tags:
 * **History & Aim:** Started as a forum to support **German–Polish reconciliation**; works to promote **European integration, political dialogue, peace, and security cooperation**.
 * **Map:** [[08-Mapping-Places-in-News#^weimar-germany|Weimar (Germany — France, Germany, Poland)]]
 
+#### Cross-References (Regional & Multilateral Groupings)
+* **ICCAT (25th Special Meeting, Vilamoura, Portugal):** Inter-governmental **RFMO** (signed **1966**, force **1969**, HQ **Madrid, Spain**; **56 Contracting Parties**, **India NOT a member**); broke **18-year deadlock** on **shark finning ban** (*fins naturally attached*), updated **Atlantic bluefin/skipjack tuna** & **South Atlantic swordfish** TACs, and kept **North Atlantic shortfin mako shark** retention ban. → [[06-Science-Health-and-Environment#International Commission for the Conservation of Atlantic Tunas (ICCAT)]] *(1 Dec 2026)* ^iccat-ir
+
 ---
 
 ## Trade Agreements, Connectivity & Economic Diplomacy
@@ -141,6 +144,9 @@ tags:
   * **IPR & Generics:** India resisted **"TRIPS-Plus"** rules (patent term extensions, data exclusivity), protecting **Indian Patents Act, 1970** & generic drug exports.
   * **CBAM & Non-Tariff Hurdles (Prelims Trap):** India is **NOT exempted** from **CBAM** (*Carbon Border Adjustment Mechanism*), though it got **MFN assurance** on carbon-price flexibility (matching US flexibility), a **€500 million green transition fund**, and a rebalancing mechanism against non-tariff barriers. Indian exports must still comply with strict EU **SPS** norms, **EU Deforestation Regulation (EUDR)**, and **Corporate Sustainability Due Diligence Directive (CSDDD)**.
 * **Cross-Ref:** [[05-Economy-and-Infrastructure#^india-eu-fta|India–EU FTA Sector & Tariff Summary]]
+
+#### Cross-References (Trade & Connectivity)
+* **45th India International Trade Fair (IITF) 2026:** Hosted foreign trade pavilions from **11 countries** (including **Thailand, Iran, Ghana, Nepal, Afghanistan, UAE, Turkey, China, Sri Lanka, Bangladesh**) alongside **ODOP** export promotion. → [[05-Economy-and-Infrastructure#45th India International Trade Fair (IITF) 2026]] *(1 Dec 2026)* ^iitf-2026-ir
 
 ---
 

@@ -34,7 +34,7 @@ tags:
 * **Cross-Refs & Map:** [[#Minamata Convention on Mercury]] | [[02-Polity-and-Governance#^cosmetics-regulators|CDSCO, DCGI, SLAs & BIS]] | [[08-Mapping-Places-in-News#^malappuram-keralam|Malappuram (Keralam)]]
 
 ### Bromate, PAHs & FSSAI Packaged Water Regulation
-* **What & Why:** **FSSAI** approved prosecution against **Bisleri International Pvt. Ltd.** under the **Food Safety and Standards Act, 2006** after a packaged drinking water sample from its **Goa plant** exceeded the **bromate** limit (**12 µg/L** vs. **10 µg/L**) and was declared unsafe by a **Referral Food Laboratory** due to **Polycyclic Aromatic Hydrocarbons (PAHs)**. *(30 Nov 2026)*
+* **What & Why:** **FSSAI** approved prosecution against **Bisleri International Pvt. Ltd.** under the **Food Safety and Standards Act, 2006** after a packaged drinking water sample from its **Goa plant** exceeded the **bromate** limit (**12 µg/L 0.012 ppm** vs. **10 µg/L**) and was declared unsafe by a **Referral Food Laboratory** due to **Polycyclic Aromatic Hydrocarbons (PAHs)**. *(30 Nov 2026)*
 * **FSSAI Status (Audio Prelims):** Established under the **Food Safety and Standards Act, 2006** → **statutory body**.
 * **Bromate:**
   * **Origin:** **Inorganic disinfection by-product** formed during **drinking water treatment** when **ozone** reacts with **naturally occurring bromide ions** in source water.
@@ -49,6 +49,15 @@ tags:
   * **BIS Certification Reform (Oct 2024):** **FSSAI** ended mandatory prior **BIS certification** for packaged drinking water and mineral water, shifting licensing and enforcement under **FSSAI's single-window regime**.
 * **Prelims Trap:** **Bromate** is **inorganic** (**IARC Group 2B**, limit **10 µg/L**); **PAHs** are **organic** (**Benzo[a]pyrene = IARC Group 1**, FSSAI limit **"not detectable"**, WHO **0.7 µg/L**).
 * **Cross-Refs & Map:** [[02-Polity-and-Governance#^fssai-statutory-reform|FSSAI Statutory Status & Oct 2024 Reform]] | [[08-Mapping-Places-in-News#^goa-fssai|Goa]]
+
+### Primary Ciliary Dyskinesia (PCD)
+* **What & Why:** Researchers from **Harvard Medical School** and **University Children's Hospital Münster (Germany)** identified two newly linked genes — **ECT2L** and **DZANK1** — tied to **Primary Ciliary Dyskinesia (PCD)**, advancing genetic diagnosis and future treatment options. *(1 Dec 2026)*
+* **What is PCD:** A rare, **inherited ciliopathy** caused by structural or functional defects in **motile cilia** (*microscopic hair-like projections that beat to move fluid and mucus*).
+* **Genetics & Inheritance:** Linked to **over 50 genes** (including **ECT2L** and **DZANK1** reported in late 2026); mostly follows **autosomal recessive** inheritance, though rare **X-linked** or **autosomal dominant** variants exist.
+* **Treatment:** Currently **no cure** for PCD and no established treatment that fixes the underlying cilia defect.
+* **Prelims Connection (Audio):** Keep track of gene-editing tools like **CRISPR–Cas9** (*"gene scissors"* used to cut/edit DNA) alongside newly discovered disease genes.
+
+#### Cross-References (Public Health & Regulation)
 * **US Exit from WHO & IHR (2005):** US formally exited **WHO** on **22 Jan 2026** (WHO Constitution has **no withdrawal clause**); **WHO** (founded **7 April 1948**, HQ **Geneva**, **SEARO** in **New Delhi**) runs legally binding **International Health Regulations (IHR), 2005** for reporting **PHEICs**. → [[04-International-Relations#US Withdrawal from WHO & About WHO]] *(30 Nov 2026 — Jan 2026 Prelims CA)* ^who-withdrawal-ihr
 
 ---
@@ -63,6 +72,21 @@ tags:
 * **Prelims Focus (Audio):** High-yield Prelims facts — **2013** adoption (**UNEP**), **2018** India ratification, and **Article 4** (**>1 ppm** cosmetics ban).
 * **Cross-Ref:** [[#Cosmetics Regulation in India, Operation Saundarya & Mercury Limits]]
 
+### International Commission for the Conservation of Atlantic Tunas (ICCAT)
+* **What & Where:** At its **25th Special Meeting** in **Vilamoura, Portugal**, **ICCAT** adopted a landmark agreement strengthening its **shark finning ban** — ending an **18-year deadlock** — and kept the retention ban on **North Atlantic shortfin mako sharks**. *(1 Dec 2026)*
+* **Key Outcomes of the Meeting:**
+  * **Fins Naturally Attached:** Vessels must land sharks with their **fins naturally attached**.
+  * **Tuna, Swordfish & Driftnets:** Adopted new **Total Allowable Catches (TACs)** and quotas for **Atlantic bluefin tuna** and **skipjack tuna**; raised **South Atlantic swordfish** TACs for **2027–2030**; and banned **driftnets** for catching specific ICCAT species.
+  * **Shortfin Mako Sharks:** Kept the **2021 zero-retention ban** on **North Atlantic shortfin mako sharks** due to scientific uncertainties, pending a **2027 age-validation study**.
+* **About ICCAT (Prelims Core):**
+  * **Nature:** **Inter-governmental RFMO** (*Regional Fisheries Management Organisation*).
+  * **Establishment:** Signed in **1966** (**Rio de Janeiro, Brazil**); Convention entered into force in **1969**.
+  * **Headquarters:** **Madrid, Spain**.
+  * **Jurisdiction:** **Atlantic Ocean** and **adjacent seas** (including the **Mediterranean Sea**).
+  * **Membership:** **56 Contracting Parties** (includes **European Union, USA, Japan, China, Brazil**, etc.). **Prelims Trap:** **India is NOT a member.**
+  * **Mandate:** Maintain populations of **tuna**, **tuna-like species** (**swordfish, marlins, sailfish**), and **pelagic sharks** caught along with tuna fisheries at levels permitting **Maximum Sustainable Yield (MSY)**.
+* **Cross-Ref & Map:** [[04-International-Relations#^iccat-ir|ICCAT (25th Special Meeting & RFMO Profile)]] | [[08-Mapping-Places-in-News#^vilamoura-madrid-iccat|Vilamoura (Portugal) & Madrid (Spain)]] | [[08-Mapping-Places-in-News#^rio-de-janeiro-iccat|Rio de Janeiro (Brazil)]]
+
 ---
 
 ## Science, Technology & Emerging Threats
@@ -76,3 +100,6 @@ tags:
   * Highlights risks faced by **diplomats and intelligence officers** posted abroad.
   * Prompted **compensation laws, medical tracking, and US congressional inquiries** — signalling **non-traditional, deniable weapons** in global security.
 * **Cross-Ref & Map:** [[07-Internal-Security#^havana-syndrome|Havana Syndrome (Directed-Energy Threats)]] | [[08-Mapping-Places-in-News#^havana-cuba|Havana (Cuba)]]
+
+#### Cross-References (Science & Energy)
+* **Bassi (Neemuch) Nuclear Power Project & SHANTI Act, 2025:** India's first nuclear project under the **SHANTI Act** (**2,800 MW** using **IPHWR-700**, **Stage I** of India's **3-stage nuclear programme**, under **Department of Atomic Energy / PMO**); targets **50% non-fossil capacity by 2030** (**500 GW**), **100 GW nuclear by 2047**, and **Net Zero by 2070**. → [[05-Economy-and-Infrastructure#Bassi (Neemuch) Nuclear Power Project & SHANTI Act, 2025]] *(1 Dec 2026)* ^bassi-shanti-science

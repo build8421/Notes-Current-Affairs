@@ -25,6 +25,10 @@ tags:
 * **Doloo / Silchar (Cachar District, Assam):** Strategic heart of the **Barak Valley** (tea gardens, agro-based industries); Cabinet approved a **₹2,014 crore Greenfield Airport** here (bordering Meghalaya, Manipur, Mizoram, Tripura, and Bangladesh nearby). [[05-Economy-and-Infrastructure#Greenfield Airport at Doloo, Silchar (Assam) & Greenfield vs. Brownfield Projects]] ^doloo-silchar-assam
 * **Vadodara (Gujarat):** Site of the **Tata–Airbus C-295** aircraft manufacturing facility (first made-in-India C-295 slated in 2026), reviewed as **Spain** joined **IPOI**. [[04-International-Relations#Spain Joins Indo-Pacific Oceans Initiative (IPOI)]] ^vadodara-gujarat
 * **New Delhi (WHO SEARO):** Hosts the **South-East Asia Regional Office (SEARO)** of the World Health Organization (1 of 6 regional offices). [[04-International-Relations#US Withdrawal from WHO & About WHO]] ^new-delhi-searo
+* **Bassi / Neemuch (Madhya Pradesh):** Land acquisition began for India's first nuclear power project under the **SHANTI Act, 2025** (**2,800 MW**, 4 × 700 MW IPHWR-700, by NTPC Parmanu Urja Nigam Ltd). [[05-Economy-and-Infrastructure#Bassi (Neemuch) Nuclear Power Project & SHANTI Act, 2025]] ^bassi-neemuch-mp
+* **Gulf of Khambhat / Bhavnagar–Bharuch & Dholera SIR (Gujarat):** **Kalpasar Project** proposes a **60.13-km barrier/dyke** (**26.7-km sea dyke**) across the Gulf of Khambhat connecting **Bhavnagar (Saurashtra)** to **Bharuch (South Gujarat)** (cutting distance ~180 km), impounding **Sabarmati, Mahi, Dhadhar**, surplus **Narmada** water (**Bhadbhut Barrage**), and Saurashtra coastal rivers. [[05-Economy-and-Infrastructure#The Kalpasar Project (Gujarat)]] ^kalpasar-khambhat-gujarat
+* **Seep & Ambar Rivers / Sehore (Malwa–Narmada Transition Belt, Madhya Pradesh):** **Seep** and **Ambar** are **right-bank tributaries of the Narmada River**; site of the **Seep–Ambar Pressurised Micro-Irrigation Project** (Phases 1 & 2 inaugurated in **Sehore district**). [[05-Economy-and-Infrastructure#Seep–Ambar Irrigation Project (Madhya Pradesh)]] ^seep-ambar-mp
+* **Pokhran Field Firing Ranges (Rajasthan):** Successful test-firing site of **JWALA MK-1** anti-drone micro-missile system (up to **5 km** range, by IG Defence). [[07-Internal-Security#JWALA MK-1 Anti-Drone Micro-Missile System]] ^pokhran-rajasthan
 
 ---
 
@@ -39,12 +43,14 @@ tags:
 * **Bulgaria (Sofia) & Black Sea:** **21st Eurozone member**; borders **Romania, Serbia, North Macedonia, Greece, Turkey**, and **Black Sea** (*Trap: **Moldova** does not touch Black Sea; **Kerch Strait** links Sea of Azov–Black Sea; **Sea of Marmara** links Black Sea–Aegean Sea*). [[04-International-Relations#Bulgaria Becomes 21st Member of the Eurozone]] ^bulgaria-black-sea
 * **Geneva / Cologny & Davos (Switzerland):** **Geneva** hosts **WHO HQ**; **Cologny, Geneva** hosts **WEF HQ**; **Davos** hosts the **WEF Annual Meeting** (where UAE–WEF signed the 2026–2030 GFC MoU). [[04-International-Relations#US Withdrawal from WHO & About WHO]] | [[04-International-Relations#Global Future Councils (GFCs) & World Economic Forum (WEF)]] ^geneva-switzerland
 * **Weimar (Germany):** German city where **France, Germany, and Poland** formed the **Weimar Triangle (1991)** (India's first-ever engagement in 2026). [[04-International-Relations#Weimar Triangle]] ^weimar-germany
+* **Vilamoura (Portugal) & Madrid (Spain):** **Vilamoura** hosted **ICCAT's 25th Special Meeting** (breaking 18-year deadlock on shark finning ban); **Madrid** hosts **ICCAT HQ** (jurisdiction over **Atlantic Ocean** & **Mediterranean Sea**). [[06-Science-Health-and-Environment#International Commission for the Conservation of Atlantic Tunas (ICCAT)]] ^vilamoura-madrid-iccat
 
 ---
 
 ## Americas
 * **Venezuela (Caracas):** Capital **Caracas** (*other cities: Maracaibo, Barquisimeto, Valencia*); borders **Colombia** (west), **Brazil** (south), **Guyana** (east), and **Caribbean Sea** (north, near **Trinidad & Tobago** and **Grenada**); site of US **Operation Absolute Resolve** linked to **Monroe Doctrine**. [[04-International-Relations#Monroe Doctrine (1823) & Venezuela Intervention]] ^venezuela-caracas
 * **Havana (Cuba):** Capital of **Cuba** where **Havana Syndrome (Anomalous Health Incidents)** was first reported among US & Canadian diplomats in **late 2016**. [[06-Science-Health-and-Environment#Havana Syndrome]] ^havana-cuba
+* **Rio de Janeiro (Brazil):** City where the **ICCAT Convention** was signed in **1966** (entered into force **1969**). [[06-Science-Health-and-Environment#International Commission for the Conservation of Atlantic Tunas (ICCAT)]] ^rio-de-janeiro-iccat
 
 ---
 

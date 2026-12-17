@@ -30,6 +30,15 @@ This vault organizes Current Affairs **topic-wise by UPSC GS Paper** so related 
 
 ## Lecture & Study Log
 
+* **1 Dec 2026 Lecture**
+  * Read & filed: **International Commission for the Conservation of Atlantic Tunas (ICCAT)** → [[06-Science-Health-and-Environment#International Commission for the Conservation of Atlantic Tunas (ICCAT)]]
+  * Read & filed: **Bassi (Neemuch) Nuclear Power Project & SHANTI Act, 2025** → [[05-Economy-and-Infrastructure#Bassi (Neemuch) Nuclear Power Project & SHANTI Act, 2025]]
+  * Read & filed: **The Kalpasar Project (Gujarat)** → [[05-Economy-and-Infrastructure#The Kalpasar Project (Gujarat)]]
+  * Read & filed: **Seep–Ambar Irrigation Project (Madhya Pradesh)** → [[05-Economy-and-Infrastructure#Seep–Ambar Irrigation Project (Madhya Pradesh)]]
+  * Read & filed: **Primary Ciliary Dyskinesia (PCD)** → [[06-Science-Health-and-Environment#Primary Ciliary Dyskinesia (PCD)]]
+  * Read & filed: **45th India International Trade Fair (IITF) 2026** → [[05-Economy-and-Infrastructure#45th India International Trade Fair (IITF) 2026]]
+  * Read & filed: **JWALA MK-1 Anti-Drone Micro-Missile System** → [[07-Internal-Security#JWALA MK-1 Anti-Drone Micro-Missile System]]
+
 * **30 Nov 2026 Lecture**
   * Read & filed: **Boita Bandana Festival, Bali Jatra & Khudurukuni Osha** → [[01-Art-and-Culture#Boita Bandana Festival, Bali Jatra & Khudurukuni Osha]]
   * Read & filed: **India's First Chief Justices of India Museum & Office of CJI** → [[02-Polity-and-Governance#India's First Chief Justices of India Museum & Office of CJI]]
