@@ -29,6 +29,12 @@ tags:
 * **Gulf of Khambhat / Bhavnagar–Bharuch & Dholera SIR (Gujarat):** **Kalpasar Project** proposes a **60.13-km barrier/dyke** (**26.7-km sea dyke**) across the Gulf of Khambhat connecting **Bhavnagar (Saurashtra)** to **Bharuch (South Gujarat)** (cutting distance ~180 km), impounding **Sabarmati, Mahi, Dhadhar**, surplus **Narmada** water (**Bhadbhut Barrage**), and Saurashtra coastal rivers. [[05-Economy-and-Infrastructure#The Kalpasar Project (Gujarat)]] ^kalpasar-khambhat-gujarat
 * **Seep & Ambar Rivers / Sehore (Malwa–Narmada Transition Belt, Madhya Pradesh):** **Seep** and **Ambar** are **right-bank tributaries of the Narmada River**; site of the **Seep–Ambar Pressurised Micro-Irrigation Project** (Phases 1 & 2 inaugurated in **Sehore district**). [[05-Economy-and-Infrastructure#Seep–Ambar Irrigation Project (Madhya Pradesh)]] ^seep-ambar-mp
 * **Pokhran Field Firing Ranges (Rajasthan):** Successful test-firing site of **JWALA MK-1** anti-drone micro-missile system (up to **5 km** range, by IG Defence). [[07-Internal-Security#JWALA MK-1 Anti-Drone Micro-Missile System]] ^pokhran-rajasthan
+* **Telangana, Uttar Pradesh, West Bengal & Punjab (Rice Belt):** Top 3 rice producers — **Telangana, UP, West Bengal**; **Punjab** leads **per-hectare yield**; **WB & UP** historically led **total cultivated area**. [[05-Economy-and-Infrastructure#India Becomes World's Largest Rice Producer]] ^rice-belt-india
+* **Tripura & Golaghat (Assam):** Sites of the **2 Central Processing Centres (CPCs)** under the **₹80 crore Agarwood Value Chain Development Scheme** (**90–96%** of India's agarwood grows in NE states, mainly **Assam & Tripura**). [[05-Economy-and-Infrastructure#Agarwood Value Chain Development Scheme]] ^tripura-golaghat-agarwood
+* **Begumpet Airport, Hyderabad (Telangana):** Hosted **Wings India 2026** (Asia's largest biennial civil aviation event, launched 2008). [[05-Economy-and-Infrastructure#Wings India 2026]] ^begumpet-hyderabad
+* **Medini (Jharkhand), Rohilkhandi (UP) & Melghati (Maharashtra):** Regions of newly recognised indigenous cattle & buffalo breeds (registered alongside synthetic cattle breeds **Karan Fries** & **Vrindavani**). [[05-Economy-and-Infrastructure#Cattle Breeds: Karan Fries and Vrindavani]] ^cattle-breeds-india
+* **Bombay Victoria Terminus – Kurla Harbour (Maharashtra):** Route of India's **first electric train (1925)**, kicking off Indian Railways electrification. [[05-Economy-and-Infrastructure#Railway Electrification (99.2% Broad Gauge)]] ^mumbai-vt-kurla-1925
+* **Rajasthan, Tamil Nadu, Karnataka, Assam & Goa:** The only **5 States** still having residual non-electrified Broad Gauge rail sections (**574 RKMs / 0.8%**); all other **25 States/UTs** are **100%** electrified. [[05-Economy-and-Infrastructure#Railway Electrification (99.2% Broad Gauge)]] ^rail-electrification-5states
 
 ---
 
@@ -58,6 +64,7 @@ tags:
 * **Ebène (Mauritius):** Headquarters/Secretariat of the **Indian Ocean Rim Association (IORA)**. [[04-International-Relations#Indian Ocean Rim Association (IORA)]] ^ebene-mauritius
 * **Réunion (France, Indian Ocean):** Overseas French island territory through which **France** is a member of **IORA**. [[04-International-Relations#Indian Ocean Rim Association (IORA)]] ^reunion-france
 * **Simon's Town Naval Base (near Cape Town, Western Cape, South Africa):** Hosted **BRICS Plus Naval Exercise "Will for Peace 2026"** (rebranded 3rd edition of Mosi series; India opted out). [[04-International-Relations#BRICS Plus Naval Exercise ("Will for Peace 2026")]] ^simons-town-sa
+* **Benin & Côte d'Ivoire (West Africa):** Among India's **top rice export destinations** (alongside Saudi Arabia, Iran, Iraq, UAE, and Bangladesh). [[05-Economy-and-Infrastructure#India Becomes World's Largest Rice Producer]] ^benin-cote-divoire
 
 ---
 

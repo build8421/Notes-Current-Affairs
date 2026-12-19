@@ -28,6 +28,23 @@ tags:
   * **Mandatory Disclosure:** Banks must report in their **annual financial statements** the **exact number of times** malus or clawback provisions were invoked during the year.
 * **Practical Enforcement Gap (Mains):** **Malus** works smoothly via internal accounting adjustments before vesting, whereas **clawbacks** often lead to long **civil litigation** and **income-tax complications** (e.g., landmark **ICICI Bank–Chanda Kochhar** dispute).
 
+### M.S. Sahoo Committee, National Pension System (NPS) & NPS Vatsalya
+* **What & Why:** **Pension Fund Regulatory and Development Authority (PFRDA)** set up a **15-member expert committee** headed by **M.S. Sahoo** *(former Chairperson, **IBBI** — Insolvency and Bankruptcy Board of India)* to design a framework for **assured pension payouts** under the **National Pension System (NPS)**. *(1 Dec 2026 — Jan 2026 Prelims CA)*
+* **Committee Nature:** Constituted as a **standing advisory committee** on structured pension payouts; allowed to invite external specialists for consultation.
+* **Key Objectives:**
+  * Formulate guidelines for **legally enforceable, market-based guarantees** under **NPS**.
+  * Define **lock-in periods** and **pricing**, set **risk management norms with capital requirements**, and review **tax implications** for in-system payouts.
+* **About National Pension System (NPS):**
+  * **Launch:** **1 January 2004** — **market-linked, contributory pension scheme** replacing the **Old Pension System (OPS)**.
+  * **Regulator & Law:** Administered by **PFRDA** under the **PFRDA Act, 2013**.
+  * **Contribution:** **Employees pay 10%** of basic pay + Dearness Allowance (DA), matched by a **14% government contribution**.
+* **About NPS Vatsalya:**
+  * Dedicated long-term **contributory savings scheme** under **NPS** exclusively for the **financial security of minors** (early savings habit & financial literacy).
+  * **Eligibility & Operation:** Open to all **Indian citizens (including NRI / OCI) below 18 years**; **minor is the sole beneficiary**, account operated by a **parent / legal guardian**.
+  * **Contribution Limits:** Minimum initial & annual contribution **₹250** | **no upper limit** | contributions can also be **gifted**.
+  * **Partial Withdrawals:** Allowed **after 3 years** for specific needs (**education, medical treatment**), capped at **25% of the minor's own contributions**.
+* **Cross-Refs:** [[02-Polity-and-Governance#^pfrda-nps-ibbi|PFRDA (2013 Act) & M.S. Sahoo (ex-IBBI)]] | [[03-Social-Justice-and-Schemes#^nps-vatsalya-wcd|NPS Vatsalya (Minors Savings)]]
+
 ---
 
 ## Infrastructure, Aviation & Logistics
@@ -44,6 +61,40 @@ tags:
   * **Cargo & Exports:** Supports air cargo for **tea**, **bamboo products**, and **perishable horticultural produce**, strengthening regional supply chains and export opportunities.
 * **UPSC Prelims 2024 PYQ (Greenfield Airports):** Among **Donyi Polo Airport** (Arunachal Pradesh), **Kushinagar International Airport** (UP), and **Vijayawada International Airport** (AP) — only **1 and 2 (Donyi Polo & Kushinagar)** were built as **Greenfield** projects (*Vijayawada is Brownfield*).
 * **Map:** [[08-Mapping-Places-in-News#^doloo-silchar-assam|Doloo / Silchar (Cachar District, Barak Valley, Assam)]]
+
+### Railway Electrification (99.2% Broad Gauge)
+* **What & Why:** **Indian Railways** electrified **99.2%** of its **Broad Gauge** network (**1.676 m** inner-face distance between parallel rails) — **69,427 Route Kilometres (RKMs)** out of **70,001 RKMs**. *(1 Dec 2026 — Jan 2026 Prelims CA)*
+* **History:** Began in **1925** — first electric train ran between **Bombay Victoria Terminus** and **Kurla Harbour** *(Audio: shifted over time from **coal** steam engines → **diesel** → **electric**)*.
+* **Progress Timeline:** **24% (2000)** → **>96% (2024)** → **99.2% (November 2025)**.
+* **State Coverage (Prelims Trap):** **25 States/UTs are 100% electrified**; only **5 States** still have residual non-electrified sections (**574 RKMs / 0.8%**) — **Rajasthan, Tamil Nadu, Karnataka, Assam, and Goa**.
+* **Why It Matters:** Electric traction is **~70% more economical than diesel** and sharply cuts **carbon/GHG emissions**, **air pollution**, and **fossil fuel dependence**. *(Audio: Railways also lowers bulk freight/transport costs, not just passenger travel.)*
+* **Cross-Ref & Map:** [[06-Science-Health-and-Environment#^rail-electrification-env|Railway Electrification (GHG & Air Pollution Cuts)]] | [[08-Mapping-Places-in-News#^mumbai-vt-kurla-1925|Bombay VT–Kurla Harbour (1925)]] | [[08-Mapping-Places-in-News#^rail-electrification-5states|5 States Pending 100% Electrification]]
+
+### Wings India 2026
+* **What & Where:** **Asia's largest civil aviation event**, held at **Begumpet Airport, Hyderabad**, showcasing India's rise as a global aviation hub. *(1 Dec 2026 — Jan 2026 Prelims CA)*
+* **Format & Organiser:** **Biennial** global civil aviation exhibition & conference (air displays, static exhibits, B2B/B2G meetings, policy dialogues); **launched in 2008**, organised by the **Ministry of Civil Aviation**.
+* **Theme (2026):** *"Indian Aviation: Paving the Future — From Design to Deployment, Manufacturing to Maintenance, Inclusivity to Innovation and Safety to Sustainability"*.
+* **Key Features:**
+  * Displays featuring **30+ aircraft**.
+  * Strong focus on **Sustainable Aviation Fuel (SAF)**, **green airports**, **digital air navigation**, and **advanced air mobility**.
+  * **Audio Note (Hydrogen Challenge):** Hydrogen is cleaner, but scaling it is difficult because it needs **cryogenic storage conditions**, making costs very high.
+  * **500+ B2B and B2G meetings**, CEO roundtables, and investor sessions.
+  * Full aviation value chain represented: **airlines, airports, OEMs, MROs, lessors, startups, training institutes, and regulators**.
+* **Map:** [[08-Mapping-Places-in-News#^begumpet-hyderabad|Begumpet Airport, Hyderabad (Telangana)]]
+
+---
+
+## Industry, Manufacturing & Critical Minerals
+
+### Rare Earth Permanent Magnet (REPM) Manufacturing Scheme
+* **What & Scale:** India approved a **₹7,280 crore** *Scheme to Promote Manufacturing of Sintered Rare Earth Permanent Magnets (REPM)* to build a **6,000 Metric Tonnes Per Annum (MTPA)** integrated domestic ecosystem — end-to-end from **rare-earth oxide (REO) feedstock** and alloy/metal processing to **finished sintered magnets**. *(1 Dec 2026 — Jan 2026 Prelims CA)*
+* **Nodal Ministry:** **Ministry of Heavy Industries (MHI)**.
+* **Duration:** **7 years** from award — **2-year gestation period** (facility setup) + **5 years** of **production/sales-linked incentive** disbursement.
+* **Import Dependence & Demand:** **China supplies 60–90%** of permanent magnets (**2022–25**); India's REPM demand is expected to **double by 2030**.
+* **India's Resource Base:** **13.15 million tonnes of monazite**, containing **7.23 million tonnes of rare earth oxides (REOs)** across multiple states.
+* **Why Strategic:** **Sintered Neodymium–Iron–Boron (NdFeB)** and **Samarium–Cobalt (SmCo)** magnets are among the **strongest commercial permanent magnets** *(high magnetic strength-to-size ratio & demagnetisation resistance)* — vital for **EV traction motors**, **wind turbine generators**, **aerospace**, **defence systems**, and **precision electronics**.
+* **Supporting Initiatives:** **National Critical Minerals Mission (NCMM), 2025** | **Mines and Minerals (Development and Regulation) Act, 1957 (MMDR Act)** | **Global Mineral Security Initiatives**.
+* **Cross-Ref:** [[06-Science-Health-and-Environment#^repm-critical-minerals|Sintered REPMs (NdFeB & SmCo) & Monazite]]
 
 ---
 
@@ -121,6 +172,50 @@ tags:
   * **One District One Product (ODOP) Pavilion:** Showcases district-specific **handicrafts, textiles, agri-produce, and regional cuisines**, linking grassroots artisans and **MSMEs** to domestic and **export** markets.
   * **International Participation:** Foreign pavilions from **11 countries** (including **Thailand, Iran, Ghana, Nepal, Afghanistan, UAE, Turkey, China, Sri Lanka, and Bangladesh**), boosting bilateral trade and exports.
 * **Cross-Refs:** [[01-Art-and-Culture#^iitf-2026-culture|IITF 2026 ("Vikas aur Virasat" & ODOP Crafts)]] | [[04-International-Relations#^iitf-2026-ir|IITF 2026 Foreign Pavilions (11 Countries)]]
+
+### India Becomes World's Largest Rice Producer
+* **What & Context:** Union Agriculture & Farmers' Welfare Minister **Shivraj Singh Chouhan** announced **India surpassed China** as the **world's largest rice producer**; govt also released **184 new high-yielding, climate-resilient seed varieties across 25 crops** developed by **ICAR**. *(1 Dec 2026 — Jan 2026 Prelims CA)*
+* **Global Production (2024–25 agri year):** **1st India — 150.18 million tonnes (MT)** (**~26.5%** of global output), ahead of **2nd China — 145.28 MT**.
+* **Global Export Leader:** Already **world's largest rice exporter** — **20.19 million metric tonnes** in 2024–25 (**~40%** of global trade).
+* **Top Export Destinations:** **Saudi Arabia, Iran, Iraq, UAE, Benin, Bangladesh, and Côte d'Ivoire**.
+* **Top Indian States (Prelims Trap):**
+  * **Top 3 producers:** **Telangana, Uttar Pradesh, and West Bengal**.
+  * **Per-hectare yield / productivity leader:** **Punjab**.
+  * **Historical total cultivated area leaders:** **West Bengal and Uttar Pradesh**.
+* **Agro-Climatic Conditions:**
+  * **Season:** Primarily **Kharif** (grown year-round in eastern & southern states).
+  * **Temperature:** **>25°C** (ideally **25°C–35°C**) + high humidity.
+  * **Rainfall:** **>100 cm** (100–150 cm); grown via **canal & tube-well irrigation** in low-rainfall belts (**Punjab, Haryana, western UP**).
+  * **Soil:** Deep **clayey & loamy alluvial soils** with an **impermeable subsoil** to retain standing water.
+* **World's First Genome-Edited Rice Varieties (ICAR):** **DRR Dhan 100 (Kamala)** and **Pusa DST Rice 1**, developed via **CRISPR–Cas (SDN-1 / SDN-2)** *(Audio: CRISPR–Cas9)* — higher yields, **drought & salinity tolerance**, shorter maturity duration, and **no foreign DNA**.
+* **Mains Angle (Audio):** Celebrating top output has a flip side — **flooding fields** + **MSP-driven monocropping** accelerates **groundwater/water depletion** and **greenhouse gas (GHG) emissions** from paddy fields *(risk of agricultural & environmental crisis)*.
+* **Cross-Refs & Map:** [[06-Science-Health-and-Environment#^genome-edited-rice|Genome-Edited Rice (CRISPR–Cas)]] | [[06-Science-Health-and-Environment#^paddy-ghg-water|Paddy Water Depletion & GHG Emissions]] | [[08-Mapping-Places-in-News#^rice-belt-india|India Rice Belt]] | [[08-Mapping-Places-in-News#^benin-cote-divoire|Benin & Côte d'Ivoire]]
+
+### Agarwood Value Chain Development Scheme
+* **What & Outlay:** Union Minister laid the foundation stone of the **₹80 crore Agarwood Value Chain Development Scheme** in **Tripura** to build a *"farm to global markets"* value chain. *(1 Dec 2026 — Jan 2026 Prelims CA)*
+* **Key Institutional & Trade Features:**
+  * **2 Central Processing Centres (CPCs):** **Tripura** and **Golaghat, Assam** (standardised processing, branding, and marketing).
+  * **Bodies Involved:** **Agarwood Steering Group (ASG)** and **Agarwood Export Promotion Cell (AEPC)** under **MDoNER**, alongside digital integration of regulatory clearances and permits.
+  * **GI Tag & ODOP:** Process started for a **GI tag** for **Tripura Agarwood chips and oil**, paired with **One District One Product (ODOP)** promotion.
+  * **Target:** Raise **Tripura's** production capacity by **up to 50%**; **₹2,000 crore** annual market turnover potential in **3–4 years**.
+* **Distribution & Resin Formation:** **90–96%** of India's agarwood trees grow in **NE states** (mainly **Assam & Tripura**); natural resin forms in **<10% of wild trees**, prompting **artificial inoculation** in commercial plantations.
+* **Economic Uses:** **Luxury perfumery** (steam-distilled ***Oud* oil**), **incense** *(Audio: fragrance / hawan / rituals)*, and **traditional medicine** (**Ayurveda, Unani, Traditional Chinese Medicine** — rich in bioactive **chromones and terpenoids**).
+* **Conservation Status (Prelims Core):**
+  * **IUCN Red List:** **Critically Endangered**
+  * **CITES:** **Appendix II**
+  * **Wildlife (Protection) Act, 1972:** **Schedule IV** *(post-2022 Amendment)*
+* **Cross-Ref & Map:** [[06-Science-Health-and-Environment#^agarwood-conservation|Agarwood Conservation Status (CR / App II / Sch IV)]] | [[08-Mapping-Places-in-News#^tripura-golaghat-agarwood|Tripura & Golaghat (Assam)]]
+
+### Cattle Breeds: Karan Fries and Vrindavani
+* **What & Why:** Government registered **2 high-yielding synthetic cattle breeds** — **Karan Fries** and **Vrindavani**. *(1 Dec 2026 — Jan 2026 Prelims CA)*
+* **New Indigenous Cattle & Buffalo Breeds Recognised (Prelims Match-the-Following):**
+  * **Medini** — **Jharkhand**
+  * **Rohilkhandi** — **Uttar Pradesh**
+  * **Melghati** — **Maharashtra**
+* **Why Synthetic + Indigenous Focus (Audio & Mains):**
+  * Exotic/mixed breeds (e.g., *Jersey*) raise milk yield **but** gradually erode **indigenous breeds**; hence govt is pushing indigenous breed conservation alongside smart cross-breeding.
+  * **Significance of Synthetic Breeds:** Higher **milk productivity** *without compromising* **climate adaptability** and **disease resistance**.
+* **Map:** [[08-Mapping-Places-in-News#^cattle-breeds-india|Medini (Jharkhand), Rohilkhandi (UP) & Melghati (Maharashtra)]]
 
 #### Cross-References (Trade, External Sector & Agriculture)
 * **India–UAE Economic & Payment Pillars:** **CEPA** (May 2022), **Local Currency Settlement (INR–AED)**, **UPI–Aani** linkage, and **IMEC**. → [[04-International-Relations#India–UAE Joint Defence Cooperation Committee (14th JDCC) & Bilateral Ties]] *(30 Nov 2026)* ^india-uae-economy

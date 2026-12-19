@@ -35,6 +35,7 @@ tags:
 
 #### Cross-References (Women & Child)
 * **PANKHUDI Portal (MWCD):** Single-window **CSR** & partnership portal uniting **NRIs, NGOs, corporates, and govt agencies** for **nutrition, health, ECCE, and child welfare**. → [[03-Social-Justice-and-Schemes#PANKHUDI Portal (MWCD CSR & Partnership Platform)]] *(30 Nov 2026)* ^pankhudi-wcd
+* **NPS Vatsalya (Minors Savings Scheme):** Under **NPS / PFRDA** for citizens (**incl. NRI/OCI**) **<18 yrs**; min **₹250/yr** (no max, giftable), **25%** partial withdrawal after **3 yrs** (education/medical). → [[05-Economy-and-Infrastructure#M.S. Sahoo Committee, National Pension System (NPS) & NPS Vatsalya]] *(1 Dec 2026 — Jan 2026 Prelims CA)* ^nps-vatsalya-wcd
 
 ---
 

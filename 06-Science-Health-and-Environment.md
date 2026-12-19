@@ -87,6 +87,11 @@ tags:
   * **Mandate:** Maintain populations of **tuna**, **tuna-like species** (**swordfish, marlins, sailfish**), and **pelagic sharks** caught along with tuna fisheries at levels permitting **Maximum Sustainable Yield (MSY)**.
 * **Cross-Ref & Map:** [[04-International-Relations#^iccat-ir|ICCAT (25th Special Meeting & RFMO Profile)]] | [[08-Mapping-Places-in-News#^vilamoura-madrid-iccat|Vilamoura (Portugal) & Madrid (Spain)]] | [[08-Mapping-Places-in-News#^rio-de-janeiro-iccat|Rio de Janeiro (Brazil)]]
 
+#### Cross-References (Environment & Conservation)
+* **Agarwood (Conservation & Distribution):** **90–96%** in NE (**Assam & Tripura**), natural resin in **<10%** wild trees; **IUCN Critically Endangered** | **CITES Appendix II** | **WPA 1972 Schedule IV (post-2022 Amendment)**. → [[05-Economy-and-Infrastructure#Agarwood Value Chain Development Scheme]] *(1 Dec 2026 — Jan 2026 Prelims CA)* ^agarwood-conservation
+* **Paddy Cultivation (Water & GHG Risks):** Flooding + **MSP-driven monocropping** fuels **groundwater depletion** and **paddy GHG emissions** despite India hitting **150.18 MT** output. → [[05-Economy-and-Infrastructure#India Becomes World's Largest Rice Producer]] *(1 Dec 2026 — Jan 2026 Prelims CA)* ^paddy-ghg-water
+* **Railway Electrification (99.2% Broad Gauge):** **~70%** more economical than diesel; cuts **carbon/GHG emissions**, **air pollution**, and fossil fuel use (**25 States/UTs** at 100%). → [[05-Economy-and-Infrastructure#Railway Electrification (99.2% Broad Gauge)]] *(1 Dec 2026 — Jan 2026 Prelims CA)* ^rail-electrification-env
+
 ---
 
 ## Science, Technology & Emerging Threats
@@ -103,3 +108,5 @@ tags:
 
 #### Cross-References (Science & Energy)
 * **Bassi (Neemuch) Nuclear Power Project & SHANTI Act, 2025:** India's first nuclear project under the **SHANTI Act** (**2,800 MW** using **IPHWR-700**, **Stage I** of India's **3-stage nuclear programme**, under **Department of Atomic Energy / PMO**); targets **50% non-fossil capacity by 2030** (**500 GW**), **100 GW nuclear by 2047**, and **Net Zero by 2070**. → [[05-Economy-and-Infrastructure#Bassi (Neemuch) Nuclear Power Project & SHANTI Act, 2025]] *(1 Dec 2026)* ^bassi-shanti-science
+* **Genome-Edited Rice Varieties (ICAR):** **DRR Dhan 100 (Kamala)** & **Pusa DST Rice 1** — world's first **CRISPR–Cas (SDN-1 / SDN-2)** genome-edited rice (**no foreign DNA**; drought/salinity tolerant, shorter maturity). → [[05-Economy-and-Infrastructure#India Becomes World's Largest Rice Producer]] *(1 Dec 2026 — Jan 2026 Prelims CA)* ^genome-edited-rice
+* **Rare Earth Permanent Magnets (REPMs):** **Sintered NdFeB** & **SmCo** magnets (**6,000 MTPA**, **₹7,280 cr**, **MHI**); India holds **13.15 MT monazite** (**7.23 MT REOs**). → [[05-Economy-and-Infrastructure#Rare Earth Permanent Magnet (REPM) Manufacturing Scheme]] *(1 Dec 2026 — Jan 2026 Prelims CA)* ^repm-critical-minerals

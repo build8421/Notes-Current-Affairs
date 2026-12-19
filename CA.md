@@ -38,6 +38,13 @@ This vault organizes Current Affairs **topic-wise by UPSC GS Paper** so related 
   * Read & filed: **Primary Ciliary Dyskinesia (PCD)** → [[06-Science-Health-and-Environment#Primary Ciliary Dyskinesia (PCD)]]
   * Read & filed: **45th India International Trade Fair (IITF) 2026** → [[05-Economy-and-Infrastructure#45th India International Trade Fair (IITF) 2026]]
   * Read & filed: **JWALA MK-1 Anti-Drone Micro-Missile System** → [[07-Internal-Security#JWALA MK-1 Anti-Drone Micro-Missile System]]
+  * Read & filed: **India Becomes World's Largest Rice Producer** → [[05-Economy-and-Infrastructure#India Becomes World's Largest Rice Producer]]
+  * Read & filed: **M.S. Sahoo Committee, National Pension System (NPS) & NPS Vatsalya** → [[05-Economy-and-Infrastructure#M.S. Sahoo Committee, National Pension System (NPS) & NPS Vatsalya]]
+  * Read & filed: **Rare Earth Permanent Magnet (REPM) Manufacturing Scheme** → [[05-Economy-and-Infrastructure#Rare Earth Permanent Magnet (REPM) Manufacturing Scheme]]
+  * Read & filed: **Railway Electrification (99.2% Broad Gauge)** → [[05-Economy-and-Infrastructure#Railway Electrification (99.2% Broad Gauge)]]
+  * Read & filed: **Agarwood Value Chain Development Scheme** → [[05-Economy-and-Infrastructure#Agarwood Value Chain Development Scheme]]
+  * Read & filed: **Wings India 2026** → [[05-Economy-and-Infrastructure#Wings India 2026]]
+  * Read & filed: **Cattle Breeds: Karan Fries and Vrindavani** → [[05-Economy-and-Infrastructure#Cattle Breeds: Karan Fries and Vrindavani]]
 
 * **30 Nov 2026 Lecture**
   * Read & filed: **Boita Bandana Festival, Bali Jatra & Khudurukuni Osha** → [[01-Art-and-Culture#Boita Bandana Festival, Bali Jatra & Khudurukuni Osha]]
